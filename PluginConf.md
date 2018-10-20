@@ -1,12 +1,13 @@
 # PluginConf
 
 This file is used to customized some behaviour of the plugin at run time
-`{`
-`'CrcCheck':'On',`
-`'sendDelay':'1',`
-`'storeDiscoveryFrames':'0',`
-`'logFORMAT':'0'`
-`}`
+
+`{
+'CrcCheck':'On',
+'sendDelay':'1',
+'storeDiscoveryFrames':'0',
+'logFORMAT':'0'
+}`
 
 | Field                | Default | Description |
 | -----                | ------- | ----------- |
