@@ -1,0 +1,43 @@
+This file is crucial at Device creation, when a new device is paired.
+
+| Field | Value | Description |
+| ----- | ----- | ----------- |
+| Model | Device model | Device model. The device model is provided by the device at pairing time through various commands like Read Attribute Request on Basic cluster |
+| Ep    | Dictionary | The list of Ep with their corresponding clusters |
+| '01': { }   |       | List of clusters available on this Ep, and optionnaly a list of possible Type associated to this Ep |
+
+
+## Type 
+
+| Name          | Domoticz  | Description |
+| ------------- | --------- | ----------- |
+| Switch        | Switches  | On/Off     |
+| LvlControl    | Switches  | 0-100%     |
+| ColorControl  | Switches  | 0-100% / Hue   |
+| Plug          | Switches  | On/Off     |
+| Door          |        |        |
+| Motion        |        |        |
+| MSwitch       | Switches  | Switch multi level 86sw2        |
+| DSwitch       | Switches  | Double switch on different EPs  |       
+| DButton       | Switches  | Double switch on different EPs  |
+| Smoke         | Switches  |        |
+| Water         |        |        |
+| Button        | Switches|        |
+| Lux           |        |        |
+| Power         | Utility   |        |
+| Meter         | Utility   |        |
+| Temp          |        |        |
+| Aqara         | Selector  | Passive switch   |
+
+
+## Exemples
+
+* `'PST03A-v2.2.5':{'Ep':{'01':{'0406':'','0500':'','0400':'','0402':'','Type':'Door/Switch/Lux/Temp'},'02':{'0500':'','Type':''Motion''}},'Type':''},`
+  * Model : PST03A-v2.2.5
+  * EP:01 - Clusters are '0406','0500','0400','0402' and 4 devices created on Domoticz Door, Switch, Lux, Temp
+  * EP:02 - CLusters are '0500' and 1 device created on Domoticz Motion
+
+* '`lumi.plug':{'Ep':{'01'{'0006':'','000c':'','0000':'','Type':'Plug'},'02'{'000c':'','Type':'Power/Meter'}},'Type':''},`
+  * Model : lumi.plug
+  * EP:01 - Clusters are 0006','000c','0000 and 1 device created on Domoticz Plug
+  * EP:02 - Clusters is '000c' and 2 devices created on Domoticz Power and Meter
