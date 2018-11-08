@@ -1,9 +1,10 @@
 Manufacturer Codes
 
-| Code | Description |
-| ---- | -------------- |
-| 115f | Xiaomi (Plug) |
-| 1037 | Aqara (Cube) |
-| 1110 | Profalux |
-| 117c | Ikea Tradfri |
-| 1021 | Legran Netatmo |
+| Code | Description | Products |
+| ---- | -------------- | ----- |
+| 115f | Xiaomi  | SmartPlug |
+| 1037 | Aqara  | lumi.weather sensor |
+| 1110 | Profalux | blind/shutter |
+| 117c | Ikea Tradfri | Bulbe |
+| 1021 | Legran Netatmo | plug |
+| 1078 | Salus  | plug |
