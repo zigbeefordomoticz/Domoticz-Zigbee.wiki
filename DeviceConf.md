@@ -26,8 +26,10 @@ This file is crucial at Device creation, when a new device is paired.
 | Lux           |        |        |
 | Power         | Utility   |        |
 | Meter         | Utility   |        |
+| Voltage       | Utility | |
 | Temp          |        |        |
-| Aqara         | Selector  | Passive switch   |
+| Aqara         | Selector  | Passive switch, just provide object state |
+| Vibration     | Selector  | Passive switch, just provide object state |
 
 
 ## Exemples
