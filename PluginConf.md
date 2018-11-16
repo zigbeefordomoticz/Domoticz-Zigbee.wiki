@@ -21,4 +21,4 @@ This file is used to customized some behaviour of the plugin at run time
 | logFORMAT            |   0     | Enable/Disable a log formated of incoming message with Zigate Code, SQN, RSSI            |
 | ForceCreationDevice | 0 | Allow to force creation of device even if there is already one in Domoticz. This could be usefull if you loose your DeviceList-xx.txt file |
 | RemoveDevice        | 0        | if set to 1 it will remove device from Zigate in case of removal from Domoticz |
-| NetworkScan         | 21600 | Do a Network scan every 6 hours ( 21600 seconds ), output will be find in the log |
+| NetworkScan         | 21600 | Do a Network scan every 6 hours ( 21600 seconds ), output will be find in the log . At startup it will do a Network scan 2 minutes after start|
