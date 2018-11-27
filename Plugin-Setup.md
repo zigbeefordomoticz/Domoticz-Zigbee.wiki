@@ -23,4 +23,5 @@ You have some critical files under the Domoticz-Zigate folder. In case of crash,
 
 1. DeviceList-xx.txt
 1. PluginConf.txt
+1. The Domoticz Database domoticz.db (check to Domoticz)
 
