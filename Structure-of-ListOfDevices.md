@@ -1,10 +1,11 @@
+## Overview
 ListOfDevices is an internal plugin structure which is managing the all plugin database. This object is store in the DeviceList-xx.txt at different period of time:
 
 1. When a new Domoticz Device is created
 1. When stoping the plugin
 1. Every 15'
 
-Data Structure
+## Data Structure
 
 | Field Name | Description |
 | ---------- | ----------- |
