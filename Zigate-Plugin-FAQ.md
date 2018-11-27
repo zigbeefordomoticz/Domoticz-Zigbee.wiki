@@ -1,0 +1,2 @@
+# FAQ for Zigate plugin
+
