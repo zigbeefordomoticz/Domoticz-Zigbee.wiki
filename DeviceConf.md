@@ -4,8 +4,7 @@ This file is crucial at Device creation, when a new device is paired.
 | ----- | ----- | ----------- |
 | Model | Device model | Device model. The device model is provided by the device at pairing time through various commands like Read Attribute Request on Basic cluster |
 | Ep    | Dictionary | The list of Ep with their corresponding clusters |
-| '01': { }   |       | List of clusters available on this Ep, and optionnaly a list of possible Type associated to this Ep |
-
+| '01': { }   |       | List of clusters available on this Ep, and optionnaly a list of possible Type associated to this Ep , in case of ColorControl Type, you can also associate a ColorMode |
 
 ## Type 
 
