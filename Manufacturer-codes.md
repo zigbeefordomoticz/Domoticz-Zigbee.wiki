@@ -6,5 +6,5 @@ Manufacturer Codes
 | 1037 | Aqara  | lumi.weather sensor |
 | 1110 | Profalux | blind/shutter |
 | 117c | Ikea Tradfri | Bulbe |
-| 1021 | Legran Netatmo | plug |
+| 1021 | Legrand Netatmo | plug |
 | 1078 | Salus  | plug |
