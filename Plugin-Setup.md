@@ -17,5 +17,10 @@ git checkout <beta-x.y>
 `cd ../domoticz/plugin/Domoticz-Zigate`
 `git pull`
 
+## Protect your data
 
+You have some critical files under the Domoticz-Zigate folder. In case of crash, you might want to have backup to restore. Here after are the files to backup
+
+1. DeviceList-xx.txt
+1. PluginConf.txt
 
