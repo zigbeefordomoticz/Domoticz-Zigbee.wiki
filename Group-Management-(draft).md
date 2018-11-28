@@ -5,7 +5,7 @@ The purpose of the Group Management is to use the ZigBee group management featur
 Group of objects will be define - in the inital stage - in a ascii file, using the python dictionary structure
 
 # Group File 
-Name GroupList-xx.txt
+Name: GroupList-xx.txt
 
 | Field | Description |
 | ----- | ----------- |
