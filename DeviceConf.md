@@ -34,9 +34,9 @@ This file is crucial at Device creation, when a new device is paired.
 
 | Color Mode | Explaination | Domoticz Widget |
 | --------- | ------------ | --------------- |
-| 0x00 | CurrentHue and CurrentSaturation | SubType sTypeColor_RGB_CW_WW_Z 0x07 // Like RGBWW,        |
-| 0x01 | CurrentX and CurrentY | SubType sTypeColor_RGB         0x02 // RGB         |
-| 0x02 | 0x02: ColorTemperatureMireds | SubType sTypeColor_CW_WW | 
+| 0x00 | CurrentHue and CurrentSaturation | SubType sTypeColor_RGB_CW_WW_Z 0x07 Like RGBWW |
+| 0x01 | CurrentX and CurrentY | SubType sTypeColor_RGB 0x02 // RGB |
+| 0x02 | ColorTemperatureMireds | SubType sTypeColor_CW_WW | 
 
 ## Exemples
 
