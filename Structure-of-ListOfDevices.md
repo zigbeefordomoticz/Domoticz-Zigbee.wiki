@@ -34,7 +34,8 @@ ListOfDevices is an internal plugin structure which is managing the all plugin d
 | Version | plugin data structure version |
 | Stamp | timestamp of the last message received |
 | ColorInfos | Color info reported by the device (if applicable) |
-| NO cfg rprtng | list of clusters not able to be managed via Configure Reportin |
+| ConfigureReporting | report per Ep/Cluster if the ConfigureReporting was a success or not |
+| ReadAttributes | report per Ep/Cluster/Attribute if the ReadAttribute was a success or not |
 
 
 `b837 : {
