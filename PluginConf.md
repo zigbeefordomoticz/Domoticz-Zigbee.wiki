@@ -28,3 +28,4 @@ This file is used to customized some behaviour of the plugin at run time
 | zmode | ZigBee | Define the way to communicate with Zigate. Zigbee stands for sending command, wiating for Status and then waiting for Data before sending a new command. You can have 'Agressive', in that case we don't wait for Data before sending the next command. |
 | reTransmit | 1 | If the expected data are not received after zTimeOut then we will re send the command |
 | zTimeOut | 2 | Time delay (in seconds) given for waiting a Status or Data after sending a command |
+| forceConfigureReporting | 0 | Allow to re-init the Configure Reporting of all known devices |
