@@ -1,6 +1,10 @@
 Welcome to the Domoticz-Zigate wiki!
 
-
+# The FAQ Corners
+* [IKEA Tradfri corner](https://github.com/sasu-drooz/Domoticz-Zigate/wiki/IKEA-Tradfri-corner)
+* [Xiaomi/Aqara corner](https://github.com/sasu-drooz/Domoticz-Zigate/wiki/Xiaomi-Corner)
+* [Zigate](https://github.com/sasu-drooz/Domoticz-Zigate/wiki/Zigate-FAQ)
+* [Zigate Plugin](https://github.com/sasu-drooz/Domoticz-Zigate/wiki/Zigate-Plugin-FAQ)
 
 # Advanced Section
 You'll find advanced information like How to configure the plugin for adding new - non-certfied devices -
