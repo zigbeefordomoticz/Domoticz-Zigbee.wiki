@@ -11,3 +11,10 @@ To install:
 * Restart Domoticz.
 
 In the web UI, navigate to the Hardware page. In the hardware dropdown there will be an entry called &quot;Zigate plugin&quot;.
+
+== Update ==
+The plugin is regularly updated. For bug fixing or enhacement. In order to keep the plugin up to date
+
+* Go in your Domoticz directory using a command line and open the plugins directory then the Domoticz-Zigate-Plugin directory.
+* Run: <code>git pull</code>
+* Restart Domoticz.
