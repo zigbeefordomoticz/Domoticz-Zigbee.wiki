@@ -18,3 +18,13 @@ The plugin is regularly updated. For bug fixing or enhacement. In order to keep 
 * Go in your Domoticz directory using a command line and open the plugins directory then the Domoticz-Zigate-Plugin directory.
 * Run: <code>git pull</code>
 * Restart Domoticz.
+
+== Plugin branches ==
+
+The plugin is under constant development in order to bug fix and add new features as well as taking into account new devices.
+
+The code is available under different branches
+
+* 'stable' this is the stable branch, you can 
+* 'beta' if existing is the branch where new features are put for maturation and larger tests. You can eventually use it on a production system, but you must be aware of what you are doing.
+* 'devel' this is where the new features are developped. This branch is highly un-stable and shouldn't be used in a production like environment (except if you know what you are doing)
