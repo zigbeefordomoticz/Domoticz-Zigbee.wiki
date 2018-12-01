@@ -1,4 +1,4 @@
-== Installation ==
+## Installation
 
 Python version 3.4 or higher required &amp; Domoticz version 3.87xx or greater.
 
@@ -12,14 +12,21 @@ To install:
 
 In the web UI, navigate to the Hardware page. In the hardware dropdown there will be an entry called &quot;Zigate plugin&quot;.
 
-== Update ==
+## Update
 The plugin is regularly updated. For bug fixing or enhacement. In order to keep the plugin up to date
 
 * Go in your Domoticz directory using a command line and open the plugins directory then the Domoticz-Zigate-Plugin directory.
 * Run: <code>git pull</code>
 * Restart Domoticz.
 
-== Plugin branches ==
+## Protect your data
+You have some critical files under the Domoticz-Zigate folder. In case of crash, you might want to have backup to restore. Here after are the files to backup
+
+    DeviceList-xx.txt
+    PluginConf.txt
+    The Domoticz Database domoticz.db (check to Domoticz)
+
+## Plugin branches
 
 The plugin is under constant development in order to bug fix and add new features as well as taking into account new devices.
 
