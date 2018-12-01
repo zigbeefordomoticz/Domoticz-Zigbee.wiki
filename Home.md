@@ -1,7 +1,6 @@
 Welcome to the Domoticz-Zigate wiki!
 
 # Plugin Installation & Update
-* https://github.com/sasu-drooz/Domoticz-Zigate/wiki/Plugin-Setup
 * https://github.com/sasu-drooz/Domoticz-Zigate/wiki/Plugin-Installation
 
 # Enable the plugin in Domoticz
