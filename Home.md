@@ -1,5 +1,13 @@
 Welcome to the Domoticz-Zigate wiki!
 
+# Plugin Installation & Update
+* https://github.com/sasu-drooz/Domoticz-Zigate/wiki/Plugin-Setup
+* https://github.com/sasu-drooz/Domoticz-Zigate/wiki/Plugin-Installation
+
+# Enable the plugin in Domoticz
+* https://github.com/sasu-drooz/Domoticz-Zigate/wiki/Plugin-Configuration
+
+# Plugin 
 # The FAQ Corners
 * [IKEA Tradfri corner](https://github.com/sasu-drooz/Domoticz-Zigate/wiki/IKEA-Tradfri-corner)
 * [Xiaomi/Aqara corner](https://github.com/sasu-drooz/Domoticz-Zigate/wiki/Xiaomi-Corner)
