@@ -1,6 +1,6 @@
 ## Installation
 
-Python version 3.4 or higher required &amp; Domoticz version 3.87xx or greater.
+Python version 3.5 or higher required &amp; Domoticz version 3.87xx or greater.
 
 To install:
 
