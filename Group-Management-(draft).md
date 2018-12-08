@@ -30,6 +30,12 @@ Here we have 3 groups to be defined.
 * Second group named 'Shutters South' will be assigned to the Group ID 0015 and will manage 4 shutters
 * Third group named 'Shutters Palace' will be assigned to the Group ID 0016 and will manage all shutters
 
+## How to enable it
+
+1. Enable the functionality in the plugin
+Edit the file PluginConf.txt and add in the middle the here after line:
+`'enablegroupmanagement':'1',`
+
 ## How to add a new device to an existing group
 
 ## How to remove a device from an existing group
