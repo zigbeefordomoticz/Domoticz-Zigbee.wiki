@@ -1,0 +1,35 @@
+## Purpose
+The purpose is to offer the possibility to use the Zigate group functionality.
+
+## Approach
+The group will be managed through domoticz widgets (not in the group section, but in the switch).
+
+## General Approach
+As we don't have any user interface to manage the group, the plugin will rely on an ImportGroups.txt file in which the user will describe the groups to be created/managed by Zigate.
+Through the Domoticz Widget the user will be able to manage ( On/Off, Set Level, Color Control) the set of devices attached to that group
+
+## ImportGroups.txt 
+
+This is a text file with 1 line per group. Each field will be separated by a ','. Usually call csv
+
+Column description
+1. Group Id: this is a 4 digits hexa number ( from 0001 to ffff ) user define
+1. Group Name: a series of ASCII characters to name the group. This name will be use for creating the widget into Domoticz.
+1. Device ID List: this is a list of IEEE addresses separated by a ',' The user can find the IEEE in the Domoticz Device list under the column (Device ID)
+
+### Example
+
+`0014, Shutters North,20918a0000038f6f, 20918a0000038f6f, 20918a0000038f6f`
+`0015, Shutters South, 20918a0000038f6f, 20918a0000038f69, 20918a0000038f65, 20918a0000038f6b`
+`0016, Shutters Palace, 20918a0000038f6f, 20918a0000038f6f, 20918a0000038f6f, 20918a0000038f6f, 20918a0000038f69, 20918a0000038f65, 20918a0000038f6b`
+
+Here we have 3 groups to be defined. 
+* First group named 'Shutters Nord' will be assigned to the Group Id 0014 and will have 3 shutters
+* Second group named 'Shutters South' will be assigned to the Group ID 0015 and will manage 4 shutters
+* Third group named 'Shutters Palace' will be assigned to the Group ID 0016 and will manage all shutters
+
+## How to add a new device to an existing group
+
+## How to remove a device from an existing group
+
+## How to remove a group 
