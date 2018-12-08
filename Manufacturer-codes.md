@@ -8,3 +8,4 @@ Manufacturer Codes
 | 117c | Ikea Tradfri | Bulbe |
 | 1021 | Legrand Netatmo | plug |
 | 1078 | Salus  | plug |
+| c05e | Hue | Bulb |
