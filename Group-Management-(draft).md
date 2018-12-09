@@ -5,7 +5,10 @@ The purpose is to offer the possibility to use the Zigate group functionality.
 The group will be managed through domoticz widgets (not in the group section, but in the switch).
 
 ## General Approach
-As we don't have any user interface to manage the group, the plugin will rely on an ImportGroups.txt file in which the user will describe the groups to be created/managed by Zigate.
+As we don't have any user interface to manage the group, the plugin will rely on 
+1. any Remote Controller wih which the user has created group. Automatically the Plugin will retreive those groups and will create a widget in Domoticz
+1. an GroupList-xx.txt file in which the user will describe the groups to be created/managed by Zigate.
+
 Through the Domoticz Widget the user will be able to manage ( On/Off, Set Level, Color Control) the set of devices attached to that group
 
 ## ImportGroups.txt 
