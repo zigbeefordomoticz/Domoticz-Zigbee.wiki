@@ -51,3 +51,5 @@ Edit the file PluginConf.txt and add in the middle the here after line:
 ## How to remove a device from an existing group
 
 ## How to remove a group 
+When you remove a group you will remove the group membership for each concerning device
+
