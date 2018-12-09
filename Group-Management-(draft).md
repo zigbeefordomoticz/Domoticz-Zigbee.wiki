@@ -12,11 +12,18 @@ As we don't have any user interface to manage the group, the plugin will rely on
 Through the Domoticz Widget the user will be able to manage ( On/Off, Set Level, Color Control) the set of devices attached to that group
 
 ## Using a Remote Controller
-1. Pair/Commission each single object to the Zigate (including the remote controler)
+1. Pair/Commission each single object to the Zigate (including the remote controller)
 1. Pair the Remote Control with each Bulb you want to be part of such group
-1. Start the plugin and make sure to enable the GroupManagement
-   1. During the startup of the Plugin it will check each single main powered device (which have cluster 0x0004 ) and will request the list of group membeship.
+1. Start the plugin and make sure to enable the Group Management
+   1. During the startup of the Plugin it will check each single main powered device (which have cluster 0x0004 ) and will request the list of group membership.
    1. With all groups discovered during the scan of each device, the plugin will if require create corresponding widget in Domoticz under the name of "`<hardware name> - Zigate Group <group id>`"
+
+### Attention
+During the first discovery, you might see quiet a number of group poping-up in Domoticz. These are groups which were created prior and which might relate to some Hub or other commands.
+We suggest in order to start with a clean and managed situation to remove all of them. To do so
+1. Remove the group as you would remove a widget in Domoticz Device List
+1. wait a while ( around 1 or 2 minutes so the plugin get enough time to proceed
+1. Restart the plugin. Some group might pop-up again, then redo the steps from (1) until you don't 
 
 ## ImportGroups.txt 
 
