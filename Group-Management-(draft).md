@@ -11,6 +11,11 @@ As we don't have any user interface to manage the group, the plugin will rely on
 
 Through the Domoticz Widget the user will be able to manage ( On/Off, Set Level, Color Control) the set of devices attached to that group
 
+## Using a Remote Controller
+1. Pair/Commission each single object to the Zigate (including the remote controler)
+1. Pair the Remote Control with each Bulb you want to be part of such group
+1. Start the plugin and make sure to enable the GroupManagement
+
 ## ImportGroups.txt 
 
 This is a text file with 1 line per group. Each field will be separated by a ','. Usually call csv
