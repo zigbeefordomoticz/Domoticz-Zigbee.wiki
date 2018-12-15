@@ -14,7 +14,7 @@ To install:
 In the web UI, navigate to the Hardware page. In the hardware dropdown there will be an entry called &quot;Zigate plugin&quot;.
 
 ## Update
-The plugin is regularly updated. For bug fixing or enhacement. In order to keep the plugin up to date
+The plugin is regularly updated. For bug fixing or enhancement. In order to keep the plugin up to date
 
 * Go in your Domoticz directory using a command line and open the plugins directory then the Domoticz-Zigate-Plugin directory.
 * Run: <code>git pull</code>
@@ -33,6 +33,26 @@ The plugin is under constant development in order to bug fix and add new feature
 
 The code is available under different branches
 
-* 'stable' this is the stable branch, you can 
-* 'beta' if existing is the branch where new features are put for maturation and larger tests. You can eventually use it on a production system, but you must be aware of what you are doing.
-* 'devel' this is where the new features are developped. This branch is highly un-stable and shouldn't be used in a production like environment (except if you know what you are doing)
+## About release channels
+
+In order to provide stability and also provide more recent development, Zigate plugin has the following channels
+
+### stable
+This is considered as a solid , reliable version.
+
+### beta
+
+We can open the beta channel to provide early version and to stabilize he version priori t o be move to the stable channel
+
+### dev
+
+This is where development are under go. This is not a reliable version and could be buggy and even not working depending on the stage of integration we are.
+This branch is only for users whom known exactly what they are doing.
+
+## How to switch from one channel to the other
+
+`git pull`
+
+`git checkout stable  // will move you to the stable channel`
+
+`git checkout beta    // will move you to the beta channel`
