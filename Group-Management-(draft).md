@@ -1,17 +1,17 @@
-## Purpose
+## 1. Purpose
 The purpose is to offer the possibility to use the Zigate group functionality.
 
-## Approach
+## 2. Approach
 The group will be managed through domoticz widgets (not in the group section, but in the switch).
 
-## General Approach
+## 3. General Approach
 As we don't have any user interface to manage the group, the plugin will rely on 
 1. any Remote Controller wih which the user has created group. Automatically the Plugin will retreive those groups and will create a widget in Domoticz
 1. an GroupList-xx.txt file in which the user will describe the groups to be created/managed by Zigate.
 
 Through the Domoticz Widget the user will be able to manage ( On/Off, Set Level, Color Control) the set of devices attached to that group
 
-## 1. Using a Remote Controller
+## 3.1. Using a Remote Controller
 1. Pair/Commission each single object to the Zigate (including the remote controller)
 1. Pair the Remote Control with each Bulb you want to be part of such group
 1. Start the plugin and make sure to enable the Group Management
@@ -25,7 +25,7 @@ We suggest in order to start with a clean and managed situation to remove all of
 1. wait a while ( around 1 or 2 minutes so the plugin get enough time to proceed
 1. Restart the plugin. Some group might pop-up again, then redo the steps from (1) until you don't see any more groups.
 
-## 1. Using  configuration file
+## 3.2. Using  configuration file
 
 You can manually configure your group through a configuration file Z`igateGroupsConfig.txt`
 
@@ -47,7 +47,7 @@ for example:
 
 In the above example, the plugin will be creating a group name _Shutters North_ which includes 3 devices
 
-## To remove a group
+### To remove a group
 
 You can either remove the group from Domoticz by removing the corresponding widget, or you can simply leave the group id with no other device listed
 
@@ -57,17 +57,25 @@ for example:
 
 In the above example, at the next start, the group Id _0014_ will be removed. This means that any object which belongs to group _0014_ will get their membership removed.
 
+### To Update a group
 
-## How to enable it
+You want to add or to remove a device from the group, you simply edit the ZigateGroupConfig-xx.txt file and then you add or remove the device you want to add or remove
+
+for example:
+
+I wanted to remove one shutter '20918a0000038f6f'
+
+My initial setup was:
+`0014, Shutters North,20918a0000038f6f, 20918a0000038f6f, 
+
+`0014, Shutters North,20918a0000038f6f`
+
+
+## 3.3. How to enable it
 
 1. Enable the functionality in the plugin
 Edit the file PluginConf.txt and add in the middle the here after line:
 `'enablegroupmanagement':'1',`
 
-## How to add a new device to an existing group
 
-## How to remove a device from an existing group
-
-## How to remove a group 
-When you remove a group you will remove the group membership for each concerning device
 
