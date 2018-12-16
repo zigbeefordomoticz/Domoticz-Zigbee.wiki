@@ -42,19 +42,20 @@ Column description
 3. List the IEEE (mac address) of each devices you want to get in this group
 
 for example:
+
 `0014, Shutters North,20918a0000038f6f, 20918a0000038f6f, 20918a0000038f6f`
 
-In the above example, the plugin will be creating a group name **Shutters North** which includes 3 devices
+In the above example, the plugin will be creating a group name _Shutters North_ which includes 3 devices
 
-## To remvove a group
+## To remove a group
 
 You can either remove the group from Domoticz by removing the corresponding widget, or you can simply leave the group id with no other device listed
 
-### Example
+for example:
+
 `0014`
 
-In the above example, at the next start, the group Id 0014 will be removed. This means that any object which belongs to group **0014** will get their membership removed.
-
+In the above example, at the next start, the group Id _0014_ will be removed. This means that any object which belongs to group _0014_ will get their membership removed.
 
 
 ## How to enable it
