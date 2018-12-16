@@ -11,7 +11,7 @@ As we don't have any user interface to manage the group, the plugin will rely on
 
 Through the Domoticz Widget the user will be able to manage ( On/Off, Set Level, Color Control) the set of devices attached to that group
 
-## Using a Remote Controller
+## 1. Using a Remote Controller
 1. Pair/Commission each single object to the Zigate (including the remote controller)
 1. Pair the Remote Control with each Bulb you want to be part of such group
 1. Start the plugin and make sure to enable the Group Management
@@ -25,7 +25,7 @@ We suggest in order to start with a clean and managed situation to remove all of
 1. wait a while ( around 1 or 2 minutes so the plugin get enough time to proceed
 1. Restart the plugin. Some group might pop-up again, then redo the steps from (1) until you don't see any more groups.
 
-## Using  configuration file
+## 1. Using  configuration file
 
 You can manually configure your group through a configuration file Z`igateGroupsConfig.txt`
 
