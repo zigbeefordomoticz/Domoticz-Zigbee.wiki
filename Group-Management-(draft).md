@@ -66,7 +66,10 @@ for example:
 I wanted to remove one shutter '20918a0000038f6f'
 
 My initial setup was:
+
 `0014, Shutters North,20918a0000038f6f, 20918a0000038f6f, 
+
+The update configuration will will be : 
 
 `0014, Shutters North,20918a0000038f6f`
 
