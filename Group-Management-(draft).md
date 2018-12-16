@@ -25,7 +25,9 @@ We suggest in order to start with a clean and managed situation to remove all of
 1. wait a while ( around 1 or 2 minutes so the plugin get enough time to proceed
 1. Restart the plugin. Some group might pop-up again, then redo the steps from (1) until you don't see any more groups.
 
-## ImportGroups.txt 
+## Using  configuration file
+
+You can manually configure your group through a configuration file Z`igateGroupsConfig.txt`
 
 This is a text file with 1 line per group. Each field will be separated by a ','. Usually call csv
 
@@ -34,18 +36,26 @@ Column description
 1. Group Name: a series of ASCII characters to name the group. This name will be use for creating the widget into Domoticz.
 1. Device ID List: this is a list of IEEE addresses separated by a ',' The user can find the IEEE in the Domoticz Device list under the column (Device ID)
 
-### Example
+### To create a group
+1. define the group id
+2. define a name for this group (you will get it as the widget name created in Domoticz)
+3. List the IEEE (mac address) of each devices you want to get in this group
 
+for example:
 `0014, Shutters North,20918a0000038f6f, 20918a0000038f6f, 20918a0000038f6f`
 
-`0015, Shutters South, 20918a0000038f6f, 20918a0000038f69, 20918a0000038f65, 20918a0000038f6b`
+In the above example, the plugin will be creating a group name **Shutters North** which includes 3 devices
 
-`0016, Shutters Palace, 20918a0000038f6f, 20918a0000038f6f, 20918a0000038f6f, 20918a0000038f6f, 20918a0000038f69, 20918a0000038f65, 20918a0000038f6b`
+## To remvove a group
 
-Here we have 3 groups to be defined. 
-* First group named 'Shutters Nord' will be assigned to the Group Id 0014 and will have 3 shutters
-* Second group named 'Shutters South' will be assigned to the Group ID 0015 and will manage 4 shutters
-* Third group named 'Shutters Palace' will be assigned to the Group ID 0016 and will manage all shutters
+You can either remove the group from Domoticz by removing the corresponding widget, or you can simply leave the group id with no other device listed
+
+### Example
+`0014`
+
+In the above example, at the next start, the group Id 0014 will be removed. This means that any object which belongs to group **0014** will get their membership removed.
+
+
 
 ## How to enable it
 
