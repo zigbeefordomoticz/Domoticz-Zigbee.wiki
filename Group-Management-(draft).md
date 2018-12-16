@@ -27,7 +27,7 @@ We suggest in order to start with a clean and managed situation to remove all of
 
 ## 3.2. Using  configuration file
 
-You can manually configure your group through a configuration file Z`igateGroupsConfig.txt`
+You can manually configure your group through a configuration file `ZigateGroupsConfig-xx.txt` (where xx is the ID of your Hardware in Domoticz. If HardwareID is 7, then your configuration file will be `ZigateGroupsConfig-07.txt`
 
 This is a text file with 1 line per group. Each field will be separated by a ','. Usually call csv
 
