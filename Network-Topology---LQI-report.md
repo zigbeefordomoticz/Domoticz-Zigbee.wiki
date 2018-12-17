@@ -23,7 +23,7 @@ A raw format is also provided and is analysed via the Web UI.
 
 **(Zigate) LQI Results:**
 
-| Node | Child | Relationship | Type | Deepth | LQY | Rx on Iddle |
+| Node | Child | Relationship | Type | Depth | LQY | Rx on Iddle |
 | -----| ----- | ------------ | ---- | ------ | --- | ------------ |
 |  0000 | 27a3 |   Child |  End Device |  1 |  86 | Rx-Off |
 |  0000 | 9b5f |   Child |  End Device |  1 | 119 | Rx-Off |
@@ -80,6 +80,12 @@ A raw format is also provided and is analysed via the Web UI.
 |  2c7f | 2657 |    None |      Router | 15 |  57 |  Rx-On |
 
 * Node: 0000 is the Zigate itself ( Controller)
+* LQI : is the estimated LQI (link quality) value for radio transmissions from the neighbouring node
+* Depth: is the tree depth of the neighbouring node (where the Co-ordinator is at depth zero)
+* Relationship: is a 3-bit value representing the neighbouring node’s relationship to the local node:
+  * 0: Neighbour is the parent
+  * 1: Neighbour is a child
+  * 2: Neighbour is a sibling (has same parent)
 
 
 
