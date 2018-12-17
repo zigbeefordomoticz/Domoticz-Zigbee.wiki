@@ -9,7 +9,7 @@ There is a parameter in the PluginConf.txt file
 
 `'channel':'21',` will configure the network to the 21 as a fixed channel
 
-`'channel':'11,15,20,25',`will configure the network with a set of channels from which the Zigate will be able to choose the quietest
+`'channel':'11,15,16,21,22',`will configure the network with a set of channels from which the Zigate will be able to choose the quietest
 
 
 ## 1. Channel Selection
