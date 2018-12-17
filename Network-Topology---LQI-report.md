@@ -79,6 +79,7 @@ A raw format is also provided and is analysed via the Web UI.
 |  2c7f | 1df8 |    None |      Router | 15 | 252 |  Rx-On |
 |  2c7f | 2657 |    None |      Router | 15 |  57 |  Rx-On |
 
+* Node: 0000 is the Zigate itself ( Controller)
 
 
 
