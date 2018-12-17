@@ -1,4 +1,17 @@
 
+## Plugin Configuration
+
+The choice of 2.4-GHz band channel for the network is pre-configured  as either a fixed channel (in the range 11-26) or a set of channels from which the best channel will be selected by the Co-ordinator. In the latter case, the Co-ordinator performs an energy scan of the possible channels and chooses the quietest channel.
+
+There is a parameter in the PluginConf.txt file 
+
+`'channel':'0',` ( Default and is used for ALL channels between 11 to 26 )
+
+`'channel':'21',` will configure the network to the 21 as a fixed channel
+
+`'channel':'11,15,20,25',`will configure the network with a set of channels from which the Zigate will be able to choose the quietest
+
+
 ## 1. Channel Selection
 The channels 25 and 26 can be used in North America for operation clear of Wi-Fi interference. 
 For deployment in an environment where resource planning and bandwidth allocation can be guaranteed (see Section 1.2.5
@@ -13,16 +26,5 @@ The ZigBee protocol offers the additional benefits of a self-organising and self
 
 Source: https://www.nxp.com/docs/en/application-note/JN-AN-1079.pdf
 
-## Plugin Configuration
-
-The choice of 2.4-GHz band channel for the network is pre-configured  as either a fixed channel (in the range 11-26) or a set of channels from which the best channel will be selected by the Co-ordinator. In the latter case, the Co-ordinator performs an energy scan of the possible channels and chooses the quietest channel.
-
-There is a parameter in the PluginConf.txt file 
-
-`'channel':'0',` ( Default and is used for ALL channels between 11 to 26 )
-
-`'channel':'21',` will configure the network to the 21 as a fixed channel
-
-`'channel':'11,15,20,25',`will configure the network with a set of channels from which the Zigate will be able to choose the quietest
 
 
