@@ -22,6 +22,7 @@ A raw format is also provided and is analysed via the Web UI.
 
 
 **(Zigate) LQI Results:**
+
 `(Zigate)  Node 0000 child 27a3 relation   Child type  End Device deepth  1 linkQty  86 Rx-Idl Rx-Off
 (Zigate)  Node 0000 child 9b5f relation   Child type  End Device deepth  1 linkQty 119 Rx-Idl Rx-Off
 (Zigate)  Node 0000 child 0000 relation  Parent type Coordinator deepth  0 linkQty 254 Rx-Idl  Rx-On
