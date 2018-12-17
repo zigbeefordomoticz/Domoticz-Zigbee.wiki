@@ -24,6 +24,7 @@ A raw format is also provided and is analysed via the Web UI.
 **(Zigate) LQI Results:**
 
 | Node | Child | Relationship | Type | Deepth | LQY | Rx on Iddle |
+| -----| ----- | ------------ | ---- | ------ | --- | ------------ |
 |  0000 | 27a3 |   Child |  End Device |  1 |  86 | Rx-Off |
 |  0000 | 9b5f |   Child |  End Device |  1 | 119 | Rx-Off |
 |  0000 | 0000 |  Parent | Coordinator |  0 | 254 |  Rx-On |
