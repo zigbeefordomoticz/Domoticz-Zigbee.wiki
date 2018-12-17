@@ -1,6 +1,8 @@
 The plugin is able to provide the output of a Radio analysis. It will report for each of the channel an Interference level ( between 0 to 255). 
 
+Here is an example : 
 
+Channel 25 looks to be quietest while channel 13 is the worst
 
 | Channel | Interference |
 | ------- | ------------ |
