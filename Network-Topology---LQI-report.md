@@ -23,58 +23,61 @@ A raw format is also provided and is analysed via the Web UI.
 
 **(Zigate) LQI Results:**
 
+| Node | Child | Relationship | Type | Deepth | LQY | Rx on Iddle |
+|  0000 | 27a3 |   Child |  End Device |  1 |  86 | Rx-Off |
+|  0000 | 9b5f |   Child |  End Device |  1 | 119 | Rx-Off |
+|  0000 | 0000 |  Parent | Coordinator |  0 | 254 |  Rx-On |
+|  0000 | 1d81 |    None |      Router | 15 | 254 |  Rx-On |
+|  0000 | 1df8 |    None |      Router | 15 | 255 |  Rx-On |
+|  a6e8 | 0000 |  Parent | Coordinator |  0 | 254 |  Rx-On |
+|  a6e8 | 1a19 |    None |      Router | 15 | 255 |  Rx-On |
+|  a6e8 | 1d81 |    None |      Router | 15 | 254 |  Rx-On |
+|  b218 | 0000 |  Parent | Coordinator |  0 | 254 |  Rx-On |
+|  b218 | 1a19 |    None |      Router | 15 | 253 |  Rx-On |
+|  b218 | 1d81 |    None |      Router | 15 | 255 |  Rx-On |
+|  1d81 | 0000 |    None | Coordinator |  0 | 254 |  Rx-On |
+|  1d81 | 1a19 |    None |      Router | 15 |  46 |  Rx-On |
+|  1d81 | 1df8 |    None |      Router | 15 | 254 |  Rx-On |
+|  1d81 | 27a3 |   Child |  End Device |  1 |  86 | Rx-Off |
+|  1d81 | 9b5f |   Child |  End Device |  1 | 119 | Rx-Off |
+|  1a19 | 0000 |    None | Coordinator |  0 | 249 |  Rx-On |
+|  1a19 | 1d81 |    None |      Router | 15 |  76 |  Rx-On |
+|  1a19 | 1df8 |    None |      Router | 15 | 254 |  Rx-On |
+|  2657 | 0000 |  Parent | Coordinator |  0 | 254 |  Rx-On |
+|  2657 | 1a19 |    None |      Router | 15 | 254 |  Rx-On |
+|  2657 | 1d81 |    None |      Router | 15 | 152 |  Rx-On |
+|  e86c | 0000 |  Parent | Coordinator |  0 | 254 |  Rx-On |
+|  e86c | 1d81 |    None |      Router | 15 | 252 |  Rx-On |
+|  e86c | 1df8 |    None |      Router | 15 | 254 |  Rx-On |
+|  550f | 0000 |    None | Coordinator |  0 | 254 |  Rx-On |
+|  550f | 1d81 |  Parent |      Router | 15 | 255 |  Rx-On |
+|  550f | 1df8 |    None |      Router | 15 | 254 |  Rx-On |
+|  9ae9 | e86c | Sibling |      Router |  2 |  63 |  Rx-On |
+|  9ae9 | b218 | Sibling |      Router |  2 | 156 |  Rx-On |
+|  ee05 | 0000 | Sibling | Coordinator |  0 | 216 |  Rx-On |
+|  ee05 | 1a19 | Sibling |      Router | 15 |  42 |  Rx-On |
+|  ee05 | 1d81 | Sibling |      Router | 15 |  89 |  Rx-On |
+|  0c1f | 0000 | Sibling | Coordinator |  0 | 255 |  Rx-On |
+|  0c1f | 1a19 | Sibling |      Router | 15 |  46 |  Rx-On |
+|  0c1f | 1d81 | Sibling |      Router | 15 |  52 |  Rx-On |
+|  8bf6 | 27a3 |   Child |  End Device |  1 |  86 | Rx-Off |
+|  8bf6 | 9b5f |   Child |  End Device |  1 | 119 | Rx-Off |
+|  1df8 | 0000 |    None | Coordinator |  0 | 249 |  Rx-On |
+|  1df8 | 1d81 |    None |      Router | 15 |  76 |  Rx-On |
+|  1df8 | 1df8 |    None |      Router | 15 | 254 |  Rx-On |
+|  1df8 | 1a19 | Sibling |      Router | 15 |  46 |  Rx-On |
+|  06f8 | 0000 |    None | Coordinator |  0 | 254 |  Rx-On |
+|  06f8 | 1df8 |    None |      Router | 15 | 252 |  Rx-On |
+|  06f8 | 2657 |    None |      Router | 15 |  58 |  Rx-On |
+|  27a3 | 27a3 |   Child |  End Device |  1 |  86 | Rx-Off |
+|  27a3 | 9b5f |   Child |  End Device |  1 | 119 | Rx-Off |
+|  9b5f | 0000 |    None | Coordinator |  0 | 249 |  Rx-On |
+|  9b5f | 1d81 |    None |      Router | 15 |  76 |  Rx-On |
+|  9b5f | 1df8 |    None |      Router | 15 | 254 |  Rx-On |
+|  2c7f | 0000 |    None | Coordinator |  0 | 254 |  Rx-On |
+|  2c7f | 1df8 |    None |      Router | 15 | 252 |  Rx-On |
+|  2c7f | 2657 |    None |      Router | 15 |  57 |  Rx-On |
 
-> Node 0000 child 27a3 relation   Child type  End Device deepth  1 linkQty  86 Rx-Idl Rx-Off
-> Node 0000 child 9b5f relation   Child type  End Device deepth  1 linkQty 119 Rx-Idl Rx-Off
-> Node 0000 child 0000 relation  Parent type Coordinator deepth  0 linkQty 254 Rx-Idl  Rx-On
-> Node 0000 child 1d81 relation    None type      Router deepth 15 linkQty 254 Rx-Idl  Rx-On
-> Node 0000 child 1df8 relation    None type      Router deepth 15 linkQty 255 Rx-Idl  Rx-On
-> Node a6e8 child 0000 relation  Parent type Coordinator deepth  0 linkQty 254 Rx-Idl  Rx-On
-> Node a6e8 child 1a19 relation    None type      Router deepth 15 linkQty 255 Rx-Idl  Rx-On
-> Node a6e8 child 1d81 relation    None type      Router deepth 15 linkQty 254 Rx-Idl  Rx-On
-> Node b218 child 0000 relation  Parent type Coordinator deepth  0 linkQty 254 Rx-Idl  Rx-On
-> Node b218 child 1a19 relation    None type      Router deepth 15 linkQty 253 Rx-Idl  Rx-On
-> Node b218 child 1d81 relation    None type      Router deepth 15 linkQty 255 Rx-Idl  Rx-On
-> Node 1d81 child 0000 relation    None type Coordinator deepth  0 linkQty 254 Rx-Idl  Rx-On
-> Node 1d81 child 1a19 relation    None type      Router deepth 15 linkQty  46 Rx-Idl  Rx-On
-> Node 1d81 child 1df8 relation    None type      Router deepth 15 linkQty 254 Rx-Idl  Rx-On
-> Node 1d81 child 27a3 relation   Child type  End Device deepth  1 linkQty  86 Rx-Idl Rx-Off
-> Node 1d81 child 9b5f relation   Child type  End Device deepth  1 linkQty 119 Rx-Idl Rx-Off
-> Node 1a19 child 0000 relation    None type Coordinator deepth  0 linkQty 249 Rx-Idl  Rx-On
-> Node 1a19 child 1d81 relation    None type      Router deepth 15 linkQty  76 Rx-Idl  Rx-On
-> Node 1a19 child 1df8 relation    None type      Router deepth 15 linkQty 254 Rx-Idl  Rx-On
-> Node 2657 child 0000 relation  Parent type Coordinator deepth  0 linkQty 254 Rx-Idl  Rx-On
-> Node 2657 child 1a19 relation    None type      Router deepth 15 linkQty 254 Rx-Idl  Rx-On
-> Node 2657 child 1d81 relation    None type      Router deepth 15 linkQty 152 Rx-Idl  Rx-On
-> Node e86c child 0000 relation  Parent type Coordinator deepth  0 linkQty 254 Rx-Idl  Rx-On
-> Node e86c child 1d81 relation    None type      Router deepth 15 linkQty 252 Rx-Idl  Rx-On
-> Node e86c child 1df8 relation    None type      Router deepth 15 linkQty 254 Rx-Idl  Rx-On
-> Node 550f child 0000 relation    None type Coordinator deepth  0 linkQty 254 Rx-Idl  Rx-On
-> Node 550f child 1d81 relation  Parent type      Router deepth 15 linkQty 255 Rx-Idl  Rx-On
-> Node 550f child 1df8 relation    None type      Router deepth 15 linkQty 254 Rx-Idl  Rx-On
-> Node 9ae9 child e86c relation Sibling type      Router deepth  2 linkQty  63 Rx-Idl  Rx-On
-> Node 9ae9 child b218 relation Sibling type      Router deepth  2 linkQty 156 Rx-Idl  Rx-On
-> Node ee05 child 0000 relation Sibling type Coordinator deepth  0 linkQty 216 Rx-Idl  Rx-On
-> Node ee05 child 1a19 relation Sibling type      Router deepth 15 linkQty  42 Rx-Idl  Rx-On
-> Node ee05 child 1d81 relation Sibling type      Router deepth 15 linkQty  89 Rx-Idl  Rx-On
-> Node 0c1f child 0000 relation Sibling type Coordinator deepth  0 linkQty 255 Rx-Idl  Rx-On
-> Node 0c1f child 1a19 relation Sibling type      Router deepth 15 linkQty  46 Rx-Idl  Rx-On
-> Node 0c1f child 1d81 relation Sibling type      Router deepth 15 linkQty  52 Rx-Idl  Rx-On
-> Node 8bf6 child 27a3 relation   Child type  End Device deepth  1 linkQty  86 Rx-Idl Rx-Off
-> Node 8bf6 child 9b5f relation   Child type  End Device deepth  1 linkQty 119 Rx-Idl Rx-Off
-> Node 1df8 child 0000 relation    None type Coordinator deepth  0 linkQty 249 Rx-Idl  Rx-On
-> Node 1df8 child 1d81 relation    None type      Router deepth 15 linkQty  76 Rx-Idl  Rx-On
-> Node 1df8 child 1df8 relation    None type      Router deepth 15 linkQty 254 Rx-Idl  Rx-On
-> Node 1df8 child 1a19 relation Sibling type      Router deepth 15 linkQty  46 Rx-Idl  Rx-On
-> Node 06f8 child 0000 relation    None type Coordinator deepth  0 linkQty 254 Rx-Idl  Rx-On
-> Node 06f8 child 1df8 relation    None type      Router deepth 15 linkQty 252 Rx-Idl  Rx-On
-> Node 06f8 child 2657 relation    None type      Router deepth 15 linkQty  58 Rx-Idl  Rx-On
-> Node 27a3 child 27a3 relation   Child type  End Device deepth  1 linkQty  86 Rx-Idl Rx-Off
-> Node 27a3 child 9b5f relation   Child type  End Device deepth  1 linkQty 119 Rx-Idl Rx-Off
-> Node 9b5f child 0000 relation    None type Coordinator deepth  0 linkQty 249 Rx-Idl  Rx-On
-> Node 9b5f child 1d81 relation    None type      Router deepth 15 linkQty  76 Rx-Idl  Rx-On
-> Node 9b5f child 1df8 relation    None type      Router deepth 15 linkQty 254 Rx-Idl  Rx-On
-> Node 2c7f child 0000 relation    None type Coordinator deepth  0 linkQty 254 Rx-Idl  Rx-On
-> Node 2c7f child 1df8 relation    None type      Router deepth 15 linkQty 252 Rx-Idl  Rx-On
-> Node 2c7f child 2657 relation    None type      Router deepth 15 linkQty  57 Rx-Idl  Rx-On
+
+
 
