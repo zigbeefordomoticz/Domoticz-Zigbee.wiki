@@ -19,9 +19,8 @@ This file is used to customized some behaviour of the plugin at run time
 | allowForceCreationDomoDevice | 0 | If set to '1' it will allow to create Domoticz widget even if there is one existing |
 | forceConfigureReporting | 0 | If set to '1' it will force to re-set all configure reporting attributes |
 | forceReadAttributes | 0 | If set to 1 it will force to reset all ReadAttributes | 
-| resetMotiondelay | 30 | Number of seconds before a reset of the Motion widget status
-| vibrationAqarasensitivity | 'medium' | Sensitivity of Vibration aqara device ('high', 'medium', 'low')
-|
+| resetMotiondelay | 30 | Number of seconds before a reset of the Motion widget status |
+| vibrationAqarasensitivity | 'medium' | Sensitivity of Vibration aqara device ('high', 'medium', 'low') |
 
 ### Zigate Configuration
 | Field                | Default | Description |
