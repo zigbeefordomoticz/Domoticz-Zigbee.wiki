@@ -11,7 +11,7 @@ There is a parameter in the PluginConf.txt file
 
 `'channel':'11,15,16,21,22',`will configure the network with a set of channels from which the Zigate will be able to choose the quietest
 
-In order to take a Channel change in consideration, the Zigate requires a Software Reset ( currently done at Plugin start in the options)
+**In order to take a Channel change in consideration, the Zigate requires a Software Reset** ( currently done at Plugin start in the options)
 
 ## 1. Channel Selection
 The channels 25 and 26 can be used in North America for operation clear of Wi-Fi interference. 
