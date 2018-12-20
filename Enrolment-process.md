@@ -16,6 +16,7 @@ The Domoticz widgets creation is based on two type of information
 1. If the Model name is not found in deviceConf.txt or if the Model Name is not defined, the widgets will be created based on the Clusters found during the discovery phase.
 
 | Cluster | Widget |
+| ------- | ------ |
 [ 0x0006 | switch On/Of |
 | 0x0008 | Switch Level Control |
 | 0x000c | XCube |
