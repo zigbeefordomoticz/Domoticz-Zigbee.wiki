@@ -81,4 +81,8 @@ Edit the file PluginConf.txt and add in the middle the here after line:
 `'enablegroupmanagement':'1',`
 
 
+## 3.4 Warnings
+
+* In the current implementation of the Zigate and its plugin, when Zigate is sending a command to an object or a list of objects, there is no guaranty that the object receives the command. 
+
 
