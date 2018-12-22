@@ -20,6 +20,8 @@ A cost of 5 is used as the packet filtering threshold, which means that above th
 The report will take a certain time based on the size of the network ( number of devices and especially number of routers). The output will be put in the domoticz log in the here after format.
 A raw format is also provided and is analysed via the Web UI.
 
+** Graphical using the Web User Interface
+![Network Toplogy](https://github.com/sasu-drooz/Domoticz-Zigate/blob/dev-grpmgt/images/Network_Topology.png)
 
 **(Zigate) LQI Results:**
 
