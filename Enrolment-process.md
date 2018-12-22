@@ -44,6 +44,8 @@ There are quiet a number of reason why the Enrolment would not go through a posi
 ### What to do:
  * Check if the object is Zigbee compatible and Zigate compatible ( you can cross-check http://zigate.fr/le-materiel-compatible-zigate/ )
  * Try once more time the enrolment process
- * Check tha
+ * Check the Log file, you might get some useful information
+ * Use the forum 
+
 
 
