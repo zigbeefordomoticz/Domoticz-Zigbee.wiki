@@ -30,5 +30,20 @@ The Domoticz widgets creation is based on two type of information
 | 0x0500 | Door switch |
 | 0x0001 | Voltage |
 
+## Enrolment : dealing with Issues
+
+### Nothing happen or it failed
+
+There are quiet a number of reason why the Enrolment would not go through a positive end, but here are few elements:
+
+* The main reason is that the plugin has not ben able to collect enough information to be in a situation to create the corresponding widget. Either because:
+  * The object is not compatible with Zigate
+  * They were some communication issues during the enrolment and the plugin has not been able to collect the required information.
+  * The object is a Zigate compatible object , but the plugin doesn't manage it for now.
+
+### What to do:
+ * Check if the object is Zigbee compatible and Zigate compatible ( you can cross-check http://zigate.fr/le-materiel-compatible-zigate/ )
+ * Try once more time the enrolment process
+ * Check tha
 
 
