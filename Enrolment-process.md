@@ -19,8 +19,6 @@ The Domoticz widgets creation is based on two type of information
 | ------- | ------ |
 [ 0x0006 | switch On/Of |
 | 0x0008 | Switch Level Control |
-| 0x000c | XCube |
-| 0x0012 | XCube |
 | 0x0101 | Vibration |
 | 0x0300 | Switch Color Control |
 | 0x0400 | Lux |
