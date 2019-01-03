@@ -5,11 +5,16 @@ For more information on Python requirements we advice you to go to the [Domoticz
 
 To install:
 
-* Go in your Domoticz directory using a command line and open the plugins directory.
-* Usally you should be under <code>domoticz/plugin</code>
-* Run: <code>git clone https://github.com/sasu-drooz/Domoticz-Zigate.git</code>
-* It will create a folder 'Domoticz-Zigate'
-* Restart Domoticz.
+1. For Unix system using the Python Plugin Manager
+   * If you have [pp-manager](https://github.com/ycahome/pp-manager) installed on your system
+   * Just search for "Zigate Plugin" entry and add it.
+
+1. For manual installation
+   * Go in your Domoticz directory using a command line and open the plugins directory.
+   * Usually you should be under <code>domoticz/plugin</code>
+   * Run: <code>git clone https://github.com/sasu-drooz/Domoticz-Zigate.git</code>
+   * It will create a folder 'Domoticz-Zigate'
+   * Restart Domoticz.
 
 In the web UI, navigate to the Hardware page. In the hardware dropdown there will be an entry called &quot;Zigate plugin&quot;.
 
