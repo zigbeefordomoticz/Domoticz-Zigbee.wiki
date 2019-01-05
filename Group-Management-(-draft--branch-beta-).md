@@ -25,7 +25,7 @@ We suggest in order to start with a clean and managed situation to remove all of
 1. wait a while ( around 1 or 2 minutes so the plugin get enough time to proceed
 1. Restart the plugin. Some group might pop-up again, then redo the steps from (1) until you don't see any more groups.
 
-## 3.2. Using  configuration file
+## 3.2. Using  configuration file (not implemented yet)
 
 You can manually configure your group through a configuration file `ZigateGroupsConfig-xx.txt` (where xx is the ID of your Hardware in Domoticz. If HardwareID is 7, then your configuration file will be `ZigateGroupsConfig-07.txt`
 
