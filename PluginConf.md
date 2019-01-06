@@ -1,6 +1,10 @@
 # PluginConf
 
 This file is used to customized some behaviour of the plugin at run time
+If you are updating values in PluginConf, we strongly recommend you to make a copy of it in order to avoid any lost when doing an update of the plugin.
+
+If you name the file PluginConf-xx.txt ( where xx is the HardwareId of the plugin zigate), the plugin will use that one instead of the generic PluginConf.txt .
+
 
 `{
 'allowStoreDiscoveryFrames':'0',
@@ -51,9 +55,7 @@ This file is used to customized some behaviour of the plugin at run time
 | networkScan | 0 | Delay before doing a Scan for Interferences   |
 
 
-If you are updating values in PluginConf, we strongly recommend you to make a copy of it in order to avoid any lost when doing an update of the plugin.
 
-If you name the file PluginConf-xx.txt ( where xx is the HardwareId of the plugin zigate), the plugin will use that one instead of the generic PluginConf.txt .
 
 
 
