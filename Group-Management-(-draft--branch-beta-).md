@@ -86,3 +86,21 @@ Edit the file PluginConf.txt and add in the middle the here after line:
 * In the current implementation of the Zigate and its plugin, when Zigate is sending a command to an object or a list of objects, there is no guaranty that the object receives the command. 
 
 
+# 4 Internals
+
+Here after is an abstract on how the Group Management is handled by the plugin. 
+
+## General Process
+
+1. For each device in the Plugin database, 
+   1. request its group membership
+   1. Build a first list of Groups and device memberships
+1. If a ZigateConfiguration file exist
+   1. Check from the config file, which device must remove their group ownership
+   1. Check from the config file, which device must add a group membership
+1. If nothing to do ( no add/del group membership ) exist with Creation/Removal of Domoticz Devices
+1. Remove the necessary group membership
+1. Add the necessary group membership
+1. Go back to start ( in order to cross-check that the membership are aligned with the Config file)
+
+
