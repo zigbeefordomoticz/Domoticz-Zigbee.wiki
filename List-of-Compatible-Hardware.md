@@ -1,12 +1,3 @@
-On this page, we will report a list of devices who where tested and working with Domoticz Zigate Plugin.
-
-As the plugin is made to be the more generic as possible, you can discover that your device isn't on the list but is working well, on this case please report an issue, and specify : 
-  - Brand 
-  - Model
-  - A web link about your product
-
-
-# List of Compatible Hardware
 Purpose is to document the list of Hardware devices tested with the Zigate USB/WiFi and the Zigate plugin.
 Either the information is coming from one of the plugin user (through direct communication, Domoticz forum), or from the plugin developpers whom have make it working.
 
