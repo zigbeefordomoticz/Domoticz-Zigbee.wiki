@@ -25,7 +25,7 @@ We suggest in order to start with a clean and managed situation to remove all of
 1. wait a while ( around 1 or 2 minutes so the plugin get enough time to proceed
 1. Restart the plugin. Some group might pop-up again, then redo the steps from (1) until you don't see any more groups.
 
-## 3.2. Using  configuration file (not implemented yet)
+## 3.2. Using  configuration file
 
 You can manually configure your group through a configuration file `ZigateGroupsConfig-xx.txt` (where xx is the ID of your Hardware in Domoticz. If HardwareID is 7, then your configuration file will be `ZigateGroupsConfig-07.txt`
 
@@ -43,7 +43,7 @@ Column description
 
 for example:
 
-`0014, Shutters North,20918a0000038f6f, 20918a0000038f6f, 20918a0000038f6f`
+`0014,Shutters North,20918a0000038f6f,20918a0000038f6f,20918a0000038f6f`
 
 In the above example, the plugin will be creating a group name _Shutters North_ which includes 3 devices
 
@@ -67,11 +67,19 @@ I wanted to remove one shutter '20918a0000038f6f'
 
 My initial setup was:
 
-`0014, Shutters North,20918a0000038f6f, 20918a0000038f6f, 
+`0014,Shutters North,20918a0000038f6f,20918a0000038f6f, 
 
 The update configuration will will be : 
 
-`0014, Shutters North,20918a0000038f6f`
+`0014,Shutters North,20918a0000038f6f`
+
+
+ZigateGroupsConfig-03.txt-old
+`888d,Lampes Salon,90fd9ffffee77f7e, 90fd9ffffe1fb2c1`
+`1001,Volets Sud,20918a0000038f6b,20918a0000038f6d,20918a0000038f6f`
+`1002,Volets Nord,20918a0000038f65,20918a0000038f63,20918a0000038f69,20918a0000038f67`
+`1003,Volets Chambres,20918a0000038f69,20918a0000038f6d, 20918a0000038f6f, 20918a0000038f67`
+`1004,Volets Maison,20918a0000038f6b,20918a0000038f6d,20918a0000038f6f, 20918a0000038f65,20918a0000038f63,20918a0000038f69,20918a0000038f67`
 
 
 ### 3.3. How to enable it
