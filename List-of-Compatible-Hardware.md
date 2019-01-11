@@ -3,6 +3,7 @@ Either the information is coming from one of the plugin user (through direct com
 
 
 | Brand | Device/Type | Domoticz usage | Description | Status | Plugin Version |
+| ----- | ----------- | -------------- | ----------- | ------ | -------------- |
 | IKEA/Tradfri | LED 1622G12 | Switch Light, Level Control | You can switch on/off the lead, managed the LUX via the level control. | Fully operationnal | 2.3.5 |
 | IKEA/Tradfri | LED 1624G9  | Switch Light, Level Control, Color Control | You can switch on/off the lead, managed the LUX via the level control and the LED color, through the Color Seting. | Fully operationnal | 2.4.0 |
 | IKEA/Tradfri | LED 1545G12  | Switch Light, Level Control, Color Control | You can switch on/off the lead, managed the LUX via the level control and the LED color, through the Color Seting. | Fully operationnal | 2.4.0 |
