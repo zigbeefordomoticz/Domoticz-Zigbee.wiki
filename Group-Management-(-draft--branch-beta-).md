@@ -74,23 +74,23 @@ The update configuration will will be :
 `0014, Shutters North,20918a0000038f6f`
 
 
-## 3.3. How to enable it
+### 3.3. How to enable it
 
 1. Enable the functionality in the plugin
 Edit the file PluginConf.txt and add in the middle the here after line:
 `'enablegroupmanagement':'1',`
 
 
-## 3.4 Warnings
+### 3.4 Warnings
 
 * In the current implementation of the Zigate and its plugin, when Zigate is sending a command to an object or a list of objects, there is no guaranty that the object receives the command. 
 
 
-# 4 Internals
+## 4 Internals
 
 Here after is an abstract on how the Group Management is handled by the plugin. 
 
-## General Process
+### General Process
 
 1. For each device in the Plugin database, 
    1. request its group membership
