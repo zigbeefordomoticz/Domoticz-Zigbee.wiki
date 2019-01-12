@@ -24,6 +24,7 @@ We suggest in order to start with a clean and managed situation to remove all of
 1. Remove the group as you would remove a widget in Domoticz Device List
 1. wait a while ( around 1 or 2 minutes so the plugin get enough time to proceed
 1. Restart the plugin. Some group might pop-up again, then redo the steps from (1) until you don't see any more groups.
+1. You must have a 3.0f or above firmware installed on Zigate
 
 ## 3.2. Using  configuration file
 
