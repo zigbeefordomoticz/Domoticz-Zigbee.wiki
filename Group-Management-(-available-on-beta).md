@@ -35,7 +35,7 @@ This is a text file with 1 line per group. Each field will be separated by a ','
 Column description
 1. Group Id: this is a 4 digits hexa number ( from 0001 to ffff ) user define
 1. Group Name: a series of ASCII characters to name the group. This name will be use for creating the widget into Domoticz.
-1. Device ID List: this is a list of IEEE addresses separated by a ',' The user can find the IEEE in the Domoticz Device list under the column (Device ID)
+1. Device ID List: this is a list of IEEE addresses separated by a ',' The user can find the IEEE in the Domoticz Device list under the column (Device ID).  By default the plugin will find the most appropriate Endpoint to use. In case you have a Multi endpoint multi command device, you might want to specify which Endpoint you want to put in the specific group. In such case you can use '/' as a separator between the IEEE and the Endpoint.
 
 ### To create a group
 1. define the group id
@@ -44,9 +44,9 @@ Column description
 
 for example:
 
-`0014,Shutters North,20918a0000038f6f,20918a0000038f6f,20918a0000038f6f`
+`0014,Shutters North,20918a0000038f6f,20918a0000038f6f/01,20918a0000038f6f`
 
-In the above example, the plugin will be creating a group name _Shutters North_ which includes 3 devices
+In the above example, the plugin will be creating a group name _Shutters North_ which includes 3 devices, and for one of the device, it is specified to use the 01 endpoint only.
 
 ### To remove a group
 
@@ -73,7 +73,6 @@ My initial setup was:
 The update configuration will will be : 
 
 `0014,Shutters North,20918a0000038f6f`
-
 
 ### 3.3. How to enable it
 
