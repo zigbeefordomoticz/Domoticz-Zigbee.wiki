@@ -34,6 +34,3 @@ Here is an exemple of the Notifications Widget Logs
 
 
 ![Notifications Widget Logs](https://github.com/sasu-drooz/Domoticz-Zigate/blob/dev-grpmgt/images/Widget_Notifications.png)
-
-## 1.3 Admin Widget
-to be implemented
