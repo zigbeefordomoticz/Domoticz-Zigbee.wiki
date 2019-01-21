@@ -23,7 +23,7 @@ Other option is to get feedback from remote. For this you will need remote and l
 |down 	| hold 	| 0x8085 	| 0x01 	| None | 
 |down 	| release 	| 0x8085 	| 0x03 	| None |
 |up 	| click 	| 0x8085 	| 0x06 	| None |
-|up 	| hold 	| 0x8085 	| 0x05 	None | 
+|up 	| hold 	| 0x8085 	| 0x05 	 | None | 
 |up 	| release 	| 0x8085 	| 0x07 	| None| 
 |middle 	| click 	| 0x8095 	| 0x02 	| None |
 |left 	| click 	| 0x80A7 	| 0x07 	direction: 1 |
