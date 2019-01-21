@@ -34,6 +34,8 @@ Column description
 1. Group Name: a series of ASCII characters to name the group. This name will be use for creating the widget into Domoticz.
 1. Device ID List: this is a list of IEEE addresses separated by a ',' The user can find the IEEE in the Domoticz Device list under the column (Device ID).  By default the plugin will find the most appropriate Endpoint to use. In case you have a Multi endpoint multi command device, you might want to specify which Endpoint you want to put in the specific group. In such case you can use '/' as a separator between the IEEE and the Endpoint.
 
+If the first character of the line is '#' then it is interpreted as a comment and the line is not processed.
+
 ### To create a group
 1. define the group id
 2. define a name for this group (you will get it as the widget name created in Domoticz)
