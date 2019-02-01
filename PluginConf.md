@@ -30,6 +30,7 @@ If you name the file PluginConf-xx.txt ( where xx is the HardwareId of the plugi
 | Field                | Default | Description |
 | -----                | ------- | ----------- |
 | channel | 0 | Channel list for the ZigBee Radio |
+| blueLedOff | 0 | If set to 1, the Zigate blue light will be disabled |
 | allowRemoveZigateDevice | 0 | if set to 1, when removing a device, it will also remove the pairing from Zigate |
 
 ### Plugin Directories
