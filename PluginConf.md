@@ -29,9 +29,10 @@ If you name the file PluginConf-xx.txt ( where xx is the HardwareId of the plugi
 ### Zigate Configuration
 | Field                | Default | Description |
 | -----                | ------- | ----------- |
-| channel | 0 | Channel list for the ZigBee Radio |
-| blueLedOff | 0 | If set to 1, the Zigate blue light will be disabled |
 | allowRemoveZigateDevice | 0 | if set to 1, when removing a device, it will also remove the pairing from Zigate |
+| blueLedOff | 0 | If set to 1, the Zigate blue light will be disabled |
+| channel | 0 | Channel list for the ZigBee Radio |
+| TXpower | 0 | This function allows control for transmission and reception on a JN516x high-power module to be enabled or disabled. |
 
 ### Plugin Directories
 | Field                | Default | Description |
