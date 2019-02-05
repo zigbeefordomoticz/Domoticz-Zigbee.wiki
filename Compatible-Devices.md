@@ -1,7 +1,14 @@
 Purpose is to document the list of Hardware devices tested with the Zigate USB/WiFi and the Zigate plugin.
 Either the information is coming from one of the plugin user (through direct communication, Domoticz forum), or from the plugin developpers whom have make it working.
 
+* EUROTRONIC
+
+| Brand | Device/Type | Domoticz usage | Description | Status | Plugin Version |
+| ----- | ----------- | -------------- | ----------- | ------ | -------------- |
+| Eurotronic | Thermostat | Setpoint + Temp | Setpoint to configure the target temperature, and you can get the local temperature | 4.1.0
+
 * IKEA Tradfri
+
 | Brand | Device/Type | Domoticz usage | Description | Status | Plugin Version |
 | ----- | ----------- | -------------- | ----------- | ------ | -------------- |
 | IKEA/Tradfri | LED1623G12 | Combied Switch+Level Control |  |   Fully Operationnal | 2.3.5 |
@@ -15,32 +22,46 @@ Either the information is coming from one of the plugin user (through direct com
 | IKEA/Tradfri | TRADFRI motion sensor |  | | Not supported | required Group/Scene |
 
 * Jiawen
+
 | Brand | Device/Type | Domoticz usage | Description | Status | Plugin Version |
 | ----- | ----------- | -------------- | ----------- | ------ | -------------- |
 | Jiawen | JW-A04-RGBW Led Strip Controler | Switch Light, Level Control, Color Control |  You can switch on/off the lead, managed the LUX via the level control and the LED color, through the Color Seting. | Fully operationnal | 3.1.0 |
 
 * Legrand
+
 | Brand | Device/Type | Domoticz usage | Description | Status | Plugin Version |
 | ----- | ----------- | -------------- | ----------- | ------ | -------------- |
 | Legrand | Celiane with Netatmo Plug | Switch and Power Meter | It might happend the Power Meter doesn't work. In that case it is because the device requirers firmware update. To do so you need to have at your disposal the Legrand gateway | Tested | 2.4.0 |
 | Legrand | Celiane with Netatmo switch/Dimmer W/O neutre | Switch, Dimmmer | Dimmer not working, need update firmware ? | Tested | 2.4.0 |
 
+* Philipps
+
+| Brand | Device/Type | Domoticz usage | Description | Status | Plugin Version |
+| ----- | ----------- | -------------- | ----------- | ------ | -------------- |
+| Philipps Hue | LCT001 |              |             |        |   4.1.0        |
+| Philipps Hue | LST002 |              |             |        |   4.1.0        |
+| Philipps Hue | LCT007 |              |             |        |   4.1.0        |
+
 * Philio
+
 | Brand | Device/Type | Domoticz usage | Description | Status | Plugin Version |
 | ----- | ----------- | -------------- | ----------- | ------ | -------------- |
 | Philio Technology Corporation | Slim Multisensor PST03-A/B/C | | | Operationnal | 2.4.0 |
 
 * Profalux
+
 | Brand | Device/Type | Domoticz usage | Description | Status | Plugin Version |
 | ----- | ----------- | -------------- | ----------- | ------ | -------------- |
 | Profalux | shutter | Blind percentage inverted switch | can command the shutter from the domoticz switch, but also you can pull shutter status and update the Domoticz device. | Fully operationnal | 2.3.5 | 
 
 * Salus
+
 | Brand | Device/Type | Domoticz usage | Description | Status | Plugin Version |
 | ----- | ----------- | -------------- | ----------- | ------ | -------------- |
 | Salus | SP600 | Plug, Power Meter Voltage | Can switch on/off the plug | Power and Meter required a firmware uphgrade of Zigate > 3.0e | 3.1.0 |
 
 * Xiaomi
+
 | Brand | Device/Type | Domoticz usage | Description | Status | Plugin Version |
 | ----- | ----------- | -------------- | ----------- | ------ | -------------- |
 | Xiaomi Aqara | Human Motion Sensor | Human Motion Sensor | Switch turns on when a movement is detected | Lux sensor included doesn't work on master - report false values - To be tested in developement branch | 2.4.0 |
