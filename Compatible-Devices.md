@@ -62,8 +62,8 @@ Either the information is coming from one of the plugin user (through direct com
 
 * Xiaomi
 
-| Domoticz usage | Description | Status | Plugin Version |
-| -------------- | ----------- | ------ | -------------- |
+| Device/Type | Domoticz usage | Description | Status | Plugin Version |
+| -----------| -------------- | ----------- | ------ | -------------- |
 | Aqara Human Motion Sensor | Human Motion Sensor | Switch turns on when a movement is detected | Lux sensor included doesn't work on master - report false values - To be tested in developement branch | 2.4.0 |
 |Aqara Temperature Humidity Pressure Sensor | Temp + Humidity + Barometer | | Fully operationnal | 2.4.0 |
 | Aqara Vibration sensor | Selector Switch Take, Tilt, Move, Drop | | Under developement | dev |
