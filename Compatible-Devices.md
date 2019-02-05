@@ -1,13 +1,13 @@
 Purpose is to document the list of Hardware devices tested with the Zigate USB/WiFi and the Zigate plugin.
 Either the information is coming from one of the plugin user (through direct communication, Domoticz forum), or from the plugin developpers whom have make it working.
 
-## EUROTRONIC
+### EUROTRONIC
 
 | Device/Type | Domoticz usage | Description | Status | Plugin Version |
 | ----------- | -------------- | ----------- | ------ | -------------- |
 | Thermostat | Setpoint + Temp | Setpoint to configure the target temperature, and you can get the local temperature | 4.1.0
 
-## IKEA Tradfri
+### IKEA Tradfri
 
 | Device/Type | Domoticz usage | Description | Status | Plugin Version |
 | ----------- | -------------- | ----------- | ------ | -------------- |
@@ -21,20 +21,32 @@ Either the information is coming from one of the plugin user (through direct com
 | remote control E1524 | Remote Control | Pair the device, then associate with Ikea devices using touchlink, finaly add Zigate to the group created| Fully Operationnal | 4.10 |
 | TRADFRI motion sensor |  | | Not supported | required Group/Scene |
 
-## Jiawen
+### Innr
+
+| Device/Type | Domoticz usage | Description | Status | Plugin Version |
+| ----------- | -------------- | ----------- | ------ | -------------- |
+| BY 265      | Light White    |             | Fully Op. | 4.1.0       |
+
+### Jiawen
 
 | Device/Type | Domoticz usage | Description | Status | Plugin Version |
 | ----------- | -------------- | ----------- | ------ | -------------- |
 | JW-A04-RGBW Led Strip Controler | Switch Light, Level Control, Color Control |  You can switch on/off the lead, managed the LUX via the level control and the LED color, through the Color Seting. | Fully operationnal | 3.1.0 |
 
-* Legrand
+### Legrand
 
 | Device/Type | Domoticz usage | Description | Status | Plugin Version |
 | ----------- | -------------- | ----------- | ------ | -------------- |
 | Celiane with Netatmo Plug | Switch and Power Meter | It might happend the Power Meter doesn't work. In that case it is because the device requirers firmware update. To do so you need to have at your disposal the Legrand gateway | Tested | 2.4.0 |
 | Celiane with Netatmo switch/Dimmer W/O neutre | Switch, Dimmmer | Dimmer not working, need update firmware ? | Tested | 2.4.0 |
 
-## Philipps
+### OSRAM
+| Device/Type | Domoticz usage | Description | Status | Plugin Version |
+| ----------- | -------------- | ----------- | ------ | -------------- |
+| Smart Plug  | Plug (On/off)  |             |  Fully Op. |            |
+
+
+### Philipps
 
 | Device/Type | Domoticz usage | Description | Status | Plugin Version |
 | ----------- | -------------- | ----------- | ------ | -------------- |
@@ -42,25 +54,25 @@ Either the information is coming from one of the plugin user (through direct com
 | LST002 |              |             |        |   4.1.0        |
 | LCT007 |              |             |        |   4.1.0        |
 
-## Philio Technology Corporation
+### Philio Technology Corporation
 
 | Device/Type | Domoticz usage | Description | Status | Plugin Version |
 | ----------- | -------------- | ----------- | ------ | -------------- |
 | Slim Multisensor PST03-A/B/C | | | Operationnal | 2.4.0 |
 
-## Profalux
+### Profalux
 
 | Device/Type | Domoticz usage | Description | Status | Plugin Version |
 | ----------- | -------------- | ----------- | ------ | -------------- |
 | shutter | Blind percentage inverted switch | can command the shutter from the domoticz switch, but also you can pull shutter status and update the Domoticz device. | Fully operationnal | 2.3.5 | 
 
-## Salus
+### Salus
 
 | Device/Type | Domoticz usage | Description | Status | Plugin Version |
 | ----------- | -------------- | ----------- | ------ | -------------- |
 | SP600 | Plug, Power Meter Voltage | Can switch on/off the plug | Power and Meter required a firmware upgrade of Zigate > 3.0e | 3.1.0 |
 
-## Xiaomi
+### Xiaomi
 
 | Device/Type | Domoticz usage | Description | Status | Plugin Version |
 | -----------| -------------- | ----------- | ------ | -------------- |
