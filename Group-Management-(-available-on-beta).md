@@ -104,4 +104,7 @@ Here after is an abstract on how the Group Management is handled by the plugin.
 1. Add the necessary group membership
 1. Go back to start ( in order to cross-check that the membership are aligned with the Config file)
 
+1. When the ZigateGroupConfig has been processed and this is in line with the device group membership, the Group configuration will be stored in a GroupList-xx.pck 'pickle' format file (not editable).
+1. At start in order to speedup the startup process if the 'pickle' file is newer than the ZigateGroupConfig, we will simply load the pickle file and finish the process without a full discovery
+
 
