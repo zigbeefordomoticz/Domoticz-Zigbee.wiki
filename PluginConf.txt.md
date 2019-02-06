@@ -33,6 +33,7 @@ If you name the file PluginConf-xx.txt ( where xx is the HardwareId of the plugi
 | blueLedOff | 0 | If set to 1, the Zigate blue light will be disabled |
 | channel | 0 | Channel list for the ZigBee Radio |
 | TXpower | 0 | This function allows control for transmission and reception on a JN516x high-power module to be enabled or disabled. |
+| Ping | 1 | Enable or Disable a ping feature, which ensure that the Zigate connectivity is always on. In case of failure , retry to connect |
 
 ### Plugin Directories
 | Field                | Default | Description |
