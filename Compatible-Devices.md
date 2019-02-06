@@ -50,9 +50,9 @@ Either the information is coming from one of the plugin user (through direct com
 
 | Device/Type | Domoticz usage | Description | Status | Plugin Version |
 | ----------- | -------------- | ----------- | ------ | -------------- |
-| LCT001 |              |             |        |   4.1.0        |
-| LST002 |              |             |        |   4.1.0        |
-| LCT007 |              |             |        |   4.1.0        |
+| LCT001 |  Color Switch RGBWW | Hue bulb A19 | Full Op. |   4.1.0        |
+| LST002 |  Color Switch RGBWW | Hue LightStrips Plus | Full Op. |   4.1.0        |
+| LCT007 |  Color Switch RGBWW | Hue bulb A19 | Full Op. |   4.1.0        |
 
 ### Philio Technology Corporation
 
