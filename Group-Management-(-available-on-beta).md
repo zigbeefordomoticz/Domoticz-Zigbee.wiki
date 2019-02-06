@@ -85,6 +85,7 @@ Edit the file PluginConf.txt and add in the middle the here after line:
 ### 3.4 Warnings
 
 * In the current implementation of the Zigate and its plugin, when Zigate is sending a command to an object or a list of objects, there is no guaranty that the object receives the command. 
+* If you want to force a rescan of group membership (like if you have added a new device), you can simply remove the file GroupList-xx.txt and restart the plugin
 
 
 ## 4 Internals
@@ -106,5 +107,6 @@ Here after is an abstract on how the Group Management is handled by the plugin.
 
 1. When the ZigateGroupConfig has been processed and this is in line with the device group membership, the Group configuration will be stored in a GroupList-xx.pck 'pickle' format file (not editable).
 1. At start in order to speedup the startup process if the 'pickle' file is newer than the ZigateGroupConfig, we will simply load the pickle file and finish the process without a full discovery
+
 
 
