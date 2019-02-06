@@ -1,5 +1,7 @@
-Purpose is to document the list of Hardware devices tested with the Zigate USB/WiFi and the Zigate plugin.
-Either the information is coming from one of the plugin user (through direct communication, Domoticz forum), or from the plugin developpers whom have make it working.
+Purpose is to document the list of Hardware devices **tested** with the Zigate USB/WiFi and the Zigate plugin.
+
+Either the information is coming from one of the plugin user (through direct communication, Domoticz forum), or from the plugin developers whom have make it working.
+
 
 ### EUROTRONIC
 
