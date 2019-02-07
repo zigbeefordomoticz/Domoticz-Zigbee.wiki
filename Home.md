@@ -38,7 +38,8 @@ Here after is a non-exhaustive list of compatible devices. What is listed here i
 
 ## You want more
 You'll find advanced information like How to configure the plugin for adding new - non-certfied devices -
-
-* Usage and Information of [PluginConf.txt](https://github.com/sasu-drooz/Domoticz-Zigate/wiki/PluginConf)
+* [Coexistence between Wifi and Zigbee](https://github.com/sasu-drooz/Domoticz-Zigate/wiki/Co-existence-of-IEEE-802.15.4-at-2.4-GHz-and-Zigbee)
+* [Dealing with un-certified devices](https://github.com/sasu-drooz/Domoticz-Zigate/wiki/Dealing-with-un-certified-device)
+* [Enrolment Process](https://github.com/sasu-drooz/Domoticz-Zigate/wiki/Enrolment-process)
 * Documentation of [DeviceConf.txt](https://github.com/sasu-drooz/Domoticz-Zigate/wiki/DeviceConf)
 * [Internal Structure List Of devices ( DeviceList-xx.txt )](https://github.com/sasu-drooz/Domoticz-Zigate/wiki/Structure-of-ListOfDevices)
