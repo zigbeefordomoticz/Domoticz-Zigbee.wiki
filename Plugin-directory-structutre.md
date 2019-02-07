@@ -3,10 +3,10 @@ Starting with release 4.1 the plugin directory structure is :
 
 + domoticz/plugins/Domoticz-Zigate
 
-| | 1st level | Description | Access right |
-| - |         | ----------- | ------------ |
-| + | Classes | All python classes | read only for user (except when updating) |
-| + | Modules | All python modules | read only for user (except when updating ) |
-| + | Conf    | Configuration file | Must be RW for user to update config file |
-| + | Data    | Live data as plugin databases ( DeviceList and GroupList ) | must be RW for user |
-| + | Zdatas  | Live data where are store discovered devices (when enabled) | must be RW for user |
+| root | 1st level | Description | Access right |
+| ---  | --------- | ----------- | ------------ |
+| +    | Classes   | All python classes | read only for user (except when updating) |
+| +    | Modules   | All python modules | read only for user (except when updating ) |
+| +    | Conf      | Configuration file | Must be RW for user to update config file |
+| +    | Data      | Live data as plugin databases ( DeviceList and GroupList ) | must be RW for user |
+| +    | Zdatas    | Live data where are store discovered devices (when enabled) | must be RW for user |
