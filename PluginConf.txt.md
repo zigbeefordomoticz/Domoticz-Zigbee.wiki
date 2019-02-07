@@ -19,7 +19,7 @@ If you name the file PluginConf-xx.txt ( where xx is the HardwareId of the plugi
 ### Device Management
 | Field                | Default | Description |Version |
 | -----                | ------- | ----------- | ------ |
-| allowStoreDiscoveryFrames | 0 | If set to '1' it will store the Frames during the discovery messages | 4.0 |
+| allowStoreDiscoveryFrames | 0 | If set to '1' it will store the Frames during the discovery messages. DONT'T use it on operational system as the side effect is to push for a full discovery process and it doesn't take DeviceConf.txt in consideration | 4.0 |
 | allowForceCreationDomoDevice | 0 | If set to '1' it will allow to create Domoticz widget even if there is one existing | 4.0 |
 | forceConfigureReporting | 0 | If set to '1' it will force to re-set all configure reporting attributes | 4.0 |
 | forceReadAttributes | 0 | If set to 1 it will force to reset all ReadAttributes |  4.0 |
