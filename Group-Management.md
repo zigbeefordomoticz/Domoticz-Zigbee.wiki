@@ -86,6 +86,7 @@ Edit the file PluginConf.txt and add in the middle the here after line:
 
 * In the current implementation of the Zigate and its plugin, when Zigate is sending a command to an object or a list of objects, there is no guaranty that the object receives the command. 
 * If you want to force a rescan of group membership (like if you have added a new device), you can simply remove the file GroupList-xx.txt and restart the plugin
+* I have seen a better way to work - and discover group membership - when the bulbs are on. I highly recommending when you are configuring your groups to have all existing groups on before , and get all bulbs you want to add to a group On as well.
 
 
 ## 4 Internals
