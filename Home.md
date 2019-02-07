@@ -20,8 +20,8 @@ Here after is a non-exhaustive list of compatible devices. What is listed here i
 * [Plugin admin widgets](https://github.com/sasu-drooz/Domoticz-Zigate/wiki/Plugin-Administration) (_4.1_)
 * [Group Management](https://github.com/sasu-drooz/Domoticz-Zigate/wiki/Group-Management) (_4.1_)
 * [Plugin parameters](https://github.com/sasu-drooz/Domoticz-Zigate/wiki/PluginConf.txt)
-* [Network status](https://github.com/sasu-drooz/Domoticz-Zigate/wiki/Network-Status)
-* [Network Topology - Mesh](https://github.com/sasu-drooz/Domoticz-Zigate/wiki/Network-Topology---LQI-report)
+* [Network status](https://github.com/sasu-drooz/Domoticz-Zigate/wiki/Network-Status) (_4.1_ beta)
+* [Network Topology - Mesh](https://github.com/sasu-drooz/Domoticz-Zigate/wiki/Network-Topology---LQI-report) (4.1_ beta)
 
 ## In case of Trouble
 
