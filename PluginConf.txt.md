@@ -23,7 +23,7 @@ If you name the file PluginConf-xx.txt ( where xx is the HardwareId of the plugi
 | allowForceCreationDomoDevice | 0 | If set to '1' it will allow to create Domoticz widget even if there is one existing | 4.0 |
 | forceConfigureReporting | 0 | If set to '1' it will force to re-set all configure reporting attributes | 4.0 |
 | forceReadAttributes | 0 | If set to 1 it will force to reset all ReadAttributes |  4.0 |
-| resetMotiondelay | 30 | Number of seconds before a reset of the Motion widget status | 4.1 ]
+| resetMotiondelay | 30 | Number of seconds before a reset of the Motion widget status | 4.1 |
 | vibrationAqarasensitivity | 'medium' | Sensitivity of Vibration aqara device ('high', 'medium', 'low') | 4.1 |
 
 ### Zigate Configuration
