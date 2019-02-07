@@ -12,7 +12,9 @@ Pair your new device, the process will take a while, and will be completed when 
 
 Here after are the informations you can find : 
 
-bec0 : {'004d': 'bec000158d00024d873d8e', '8043': '0800bec00e64010401070201000f02000f0004', '8045': '0400bec00401020364', 'Ep': {'01': {'0000': {}, '0006': '00', '000c': {}, 'Type': 'Plug', '0004': {}, '0003': {}, '0010': {}, '0005': {}, '000a': {}, '0001': {}, '0002': {}}, '02': {'000c': {}, 'Type': 'Power/Meter', '0200': {}}, '03': {'000c': {}}, '64': {'000f': {}, '0200': {}}}, 'MacCapa': '8e', 'IEEE': '00158d00024d873d', 'ProfileID': '0104', 'ZDeviceID': '0107', 'Model': 'lumi.plug', 'Manufacturer': '115f', '8042': '0300bec0115f006400640000008e7f4001', 'DeviceType': 'FFD', 'LogicalType': 'Router', 'PowerSource': 'Main', 'ReceiveOnIdle': 'On', 'NbEP': '04'}
+`cat DiscoveryDevice-00158d00028f8e74.json`
+
+`{"004d": "55ab00158d00028f8e7480", "8043": {"01": "210055ab200101045f010105000000030019ffff00120700000004000300050019ffff0012", "02": "230055ab140201045f02010200030012040004000300050012", "03": "240055ab140301045f0301020003000c04000400030005000c"}, "8045": "200055ab03010203", "Ep": {"01": {"0000": {}, "0003": {}, "0019": {}, "ffff": {}, "0012": {}, "0004": {}, "0005": {}, "ClusterType": {"857": "Button_3"}}, "02": {"0003": {}, "0012": {}, "0004": {}, "0005": {}, "ClusterType": {}}, "03": {"ClusterType": {}, "0003": {}, "000c": {}, "0004": {}, "0005": {}}}, "MacCapa": "80", "IEEE": "00158d00028f8e74", "ProfileID": {"0104": "03"}, "ZDeviceID": {"5f01": "01", "5f02": "02", "5f03": "03"}, "Model": "lumi.remote.b186acn01", "App_Version": "8", "NbEP": "3"}`
 
 | Field | Description |
 | ----- | ----------- |
