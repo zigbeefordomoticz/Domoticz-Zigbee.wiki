@@ -27,8 +27,8 @@ If you name the file PluginConf-xx.txt ( where xx is the HardwareId of the plugi
 | vibrationAqarasensitivity | 'medium' | Sensitivity of Vibration aqara device ('high', 'medium', 'low') | 4.1 |
 
 ### Zigate Configuration
-| Field                | Default | Description |
-| -----                | ------- | ----------- |
+| Field                | Default | Description | Version |
+| -----                | ------- | ----------- | ------- |
 | allowRemoveZigateDevice | 0 | if set to 1, when removing a device, it will also remove the pairing from Zigate | 4.0 |
 | blueLedOff | 0 | If set to 1, the Zigate blue light will be disabled | 4.1 & Firm 3.0f |
 | channel | 0 | Channel list for the ZigBee Radio | 4.0 |
@@ -36,8 +36,8 @@ If you name the file PluginConf-xx.txt ( where xx is the HardwareId of the plugi
 | Ping | 1 | Enable or Disable a ping feature, which ensure that the Zigate connectivity is always on. In case of failure , retry to connect | 4.1 |
 
 ### Plugin Directories
-| Field                | Default | Description |
-| -----                | ------- | ----------- |
+| Field                | Default | Description | Version |
+| -----                | ------- | ----------- | ------- |
 | pluginData | pluginHome + './Data' | Absolute path to Data files ( DeviceList-xx.txt ... ) | 4.1 |
 | pluginZData | pluginHome + './Zdatas/' | Absolute path to Zdatas files ( where Discovery report will be put) | 4.1 |
 | pluginConfig | pluginHome + './Conf' | Absolution path where Config files ( DeviceConf.txt ) will be find | 4.1 |
@@ -45,18 +45,14 @@ If you name the file PluginConf-xx.txt ( where xx is the HardwareId of the plugi
 | pluginReports| pluginWWW + 'zigate/reports/' | Absolute path where reports will be created | 4.1 |
 
 ### Groups Management
-| Field                | Default | Description |
-| -----                | ------- | ----------- |
+| Field                | Default | Description | Version |
+| -----                | ------- | ----------- | ------- |
 | enablegroupmanagement | 0 | '1' enable Group Management functionality | 4.1 & Firm 3.0f |
 
 ## Reports
-| Field                | Default | Description |
-| -----                | ------- | ----------- |
+| Field                | Default | Description | Version |
+| -----                | ------- | ----------- | ------- |
 | logLQI | 0 | Time when the report must be trigger. 0 means disabled | 4.0 |
 | networkScan | 0 | Delay before doing a Scan for Interferences   | 4.0 |
-
-
-
-
 
 
