@@ -6,8 +6,8 @@ The group will be managed through domoticz widgets (not in the group section, bu
 
 ## 3. General Approach
 As we don't have any user interface to manage the group, the plugin will rely on 
-1. any Remote Controller wih which the user has created group. Automatically the Plugin will retreive those groups and will create a widget in Domoticz
-1. an ZigateGroupsConfig-xx.txt file in which the user will describe the groups to be created/managed by Zigate.
+1. any Remote Controller wih which the user has created group. Automatically the Plugin will retrieve those groups and will create a widget in Domoticz
+1. an `Conf/ZigateGroupsConfig-xx.txt` file in which the user will describe the groups to be created/managed by Zigate.
 
 Through the Domoticz Widget the user will be able to manage ( On/Off, Set Level, Color Control) the set of devices attached to that group
 
@@ -27,7 +27,7 @@ You must have a 3.0f or above firmware installed on Zigate
 
 ## 3.2. Using  configuration file
 
-You can manually configure your group through a configuration file `ZigateGroupsConfig-xx.txt` (where xx is the ID of your Hardware in Domoticz. If HardwareID is 7, then your configuration file will be `ZigateGroupsConfig-07.txt`
+You can manually configure your group through a configuration file `Conf/ZigateGroupsConfig-xx.txt` (where xx is the ID of your Hardware in Domoticz. If HardwareID is 7, then your configuration file will be `ZigateGroupsConfig-07.txt`
 
 This is a text file with 1 line per group. Each field will be separated by a ','. Usually call csv
 
@@ -61,7 +61,7 @@ In the above example, at the next start, the group Id _0014_ will be removed. Th
 
 ### To Update a group
 
-You want to add or to remove a device from the group, you simply edit the ZigateGroupConfig-xx.txt file and then you add or remove the device you want to add or remove
+You want to add or to remove a device from the group, you simply edit the `Conf/ZigateGroupsConfig-xx.txt` file and then you add or remove the device you want to add or remove
 
 for example:
 
@@ -78,14 +78,14 @@ The update configuration will will be :
 ### 3.3. How to enable it
 
 1. Enable the functionality in the plugin
-Edit the file PluginConf.txt and add in the middle the here after line:
+Edit the file `Conf/PluginConf.txt` and add in the middle the here after line:
 `'enablegroupmanagement':'1',`
 
 
 ### 3.4 Warnings
 
 * In the current implementation of the Zigate and its plugin, when Zigate is sending a command to an object or a list of objects, there is no guaranty that the object receives the command. 
-* If you want to force a rescan of group membership (like if you have added a new device), you can simply remove the file GroupList-xx.txt and restart the plugin
+* If you want to force a rescan of group membership (like if you have added a new device), you can simply remove the file `Data/GroupList-xx.txt` and restart the plugin
 * I have seen a better way to work - and discover group membership - when the bulbs are on. I highly recommending when you are configuring your groups to have all existing groups on before , and get all bulbs you want to add to a group On as well.
 
 
@@ -98,7 +98,7 @@ Here after is an abstract on how the Group Management is handled by the plugin.
 1. For each device in the Plugin database, 
    1. request its group membership
    1. Build a first list of Groups and device memberships
-1. If a ZigateConfiguration file exist
+1. If a `Conf/ZigateGroupsConfig` file exist
    1. Check from the config file, which device must remove their group ownership
    1. Check from the config file, which device must add a group membership
 1. If nothing to do ( no add/del group membership ) exist with Creation/Removal of Domoticz Devices
@@ -106,8 +106,8 @@ Here after is an abstract on how the Group Management is handled by the plugin.
 1. Add the necessary group membership
 1. Go back to start ( in order to cross-check that the membership are aligned with the Config file)
 
-1. When the ZigateGroupConfig has been processed and this is in line with the device group membership, the Group configuration will be stored in a GroupList-xx.pck 'pickle' format file (not editable).
-1. At start in order to speedup the startup process if the 'pickle' file is newer than the ZigateGroupConfig, we will simply load the pickle file and finish the process without a full discovery
+1. When the `Conf/ZigateGroupsConfig` has been processed and this is in line with the device group membership, the Group configuration will be stored in a `Data/GroupList-xx.pck` 'pickle' format file (not editable).
+1. At start in order to speedup the startup process if the 'pickle' file is newer than the `Conf/ZigateGroupsConfig`, we will simply load the pickle file and finish the process without a full discovery
 
 
 
