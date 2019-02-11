@@ -13,6 +13,10 @@ This file is crucial at Device creation, when a new device is paired.
 | Switch        | Switches  | On/Off     |
 | LvlControl    | Switches  | 0-100%     |
 | ColorControl  | Switches  | 0-100% / Hue   |
+| ColorControlRGB| RGB Color | 0-100% + RGB |
+| ColorControlRGBWW| RGB + WW | 0-100% + RGB + WW |
+| ColorControlFull| RGB + WW +Z | 0-100% + RGB + WW + Z (default) |
+| ColorControlWW| WW | 0-100+ + WW |
 | Plug          | Switches  | On/Off     |
 | Door          |        |        |
 | Motion        |        |        |
