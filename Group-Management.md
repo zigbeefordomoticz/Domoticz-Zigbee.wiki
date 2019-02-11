@@ -20,7 +20,7 @@ In order to use an IKEA/Tradfri or a Philipps Hue remote:
    1. During the startup of the Plugin it will check each single main powered device (which have cluster 0x0004 ) and will request the list of group membership.
    1. With all groups discovered during the scan of each device, the plugin will if require create corresponding widget in Domoticz under the name of "`<hardware name> - Zigate Group <group id>`"
 
-From that stage, you can eventually add Zigate to this group. It will make each remote controller event seen in Zigate. For that you'll have to use the configuration file and add create a group where you have the Bulb as well as the Zigate IEEE. You don't have to put the Remote Controller IEEE as it has been already added in the previous stage.
+From that stage, you can eventually add Zigate to this group. It will make each remote controller event seen in Zigate. For that you'll have to use the configuration file and add create a group where you have the Bulb as well as the Zigate IEEE (Zigate IEEE can be found in the utility tab under the Text Notification Widget). You don't have to put the Remote Controller IEEE as it has been already added in the previous stage.
 
 ### Attention
 During the first discovery, you might see quiet a number of group poping-up in Domoticz. These are groups which were created prior and which might relate to some Hub or other commands.
