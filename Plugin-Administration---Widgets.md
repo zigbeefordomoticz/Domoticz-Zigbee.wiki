@@ -22,6 +22,7 @@ The plugin switch to this mode, when an object is currently in pairing/enrolment
 The plugin switch to this mode, when the number of commands to Zigate is exceeding a certain threshold. In that state, you can experiment delays.
 
 ## 1.2 Text Widget
+![Notification Widgets](https://github.com/sasu-drooz/Domoticz-Zigate/blob/pre-4.1/images/Widget_Notifications.png)
 
 Here is a non-exhaustive list of notifications:
 * Enrolment Success
