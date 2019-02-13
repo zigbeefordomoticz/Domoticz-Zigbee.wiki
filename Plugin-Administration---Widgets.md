@@ -1,7 +1,9 @@
 The plugin is providing 3 widgets for administration purposes. Those Widgets are created by the plugin itself at startup phase
 
 ## 1.1 Status Widget
-![Administration Widgets](https://github.com/sasu-drooz/Domoticz-Zigate/blob/dev-grpmgt/images/Widgets_Admin.png)
+
+[Administration Widgets](https://github.com/sasu-drooz/Domoticz-Zigate/blob/dev-grpmgt/images/Widgets_Admin.png)
+
 In domoticz you will find a Widget name 'Zigate Status xx' (in the Measurement dashboard) where 'xx is the HardwareID of the plugin
 This status widget will give you information on the current state of the plugin. You can even see in the Log of the widget what have been the different states in the past 
 1. Off (Red)
