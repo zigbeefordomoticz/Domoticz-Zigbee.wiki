@@ -1,7 +1,7 @@
 TRADFRI bulb E27 WS clear 950lm
 
 {
-    "004d": "605d90fd9ffffe86c7a18e",
+    "004d": "605dxxx xxxx18e",
     "8043": {
         "01": "7300605d2201c05e0220020900000003000400050006000803000b051000040005001900201000"
     },
@@ -44,7 +44,7 @@ TRADFRI bulb E27 WS clear 950lm
             "Type": "ColorControlWW"
         }
     },
-    "IEEE": "90fd9ffffe86c7a1",
+    "IEEE": "xxxx",
     "MacCapa": "8e",
     "Manufacturer": "IKEA of Sweden",
     "Model": "TRADFRI bulb E27 WS clear 950lm",
