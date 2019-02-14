@@ -1,5 +1,5 @@
 ## 1. Purpose
-The purpose is to offer the possibility to use the Zigate group functionality.
+The purpose is to offer the possibility to use the Zigate (Zigbee) group functionality.
 
 ## 2. Glossary
 * _ZigateGroupsConfig-xx.txt_: This is a unique file per Zigate Hardware, where you will be able to configure the Groups
@@ -17,6 +17,7 @@ As we don't have any user interface to manage the group, the plugin will rely on
 
 1. an `Conf/ZigateGroupsConfig-xx.txt` file in which the user will describe the groups to be created/managed by Zigate.
 1. any Remote Controller which the user has created group. Automatically the Plugin will retrieve those groups and will create a widget in Domoticz
+   * For any Zigbee group created from the pairing of a Remote Controller and other hardware that is also paired with the zigate. The Plugin will retrieve those groups and will create widget in Domoticz for this group. (at the plugin starting time and only if domoticz accept new device,  see below more explanation)
 
 Through the Domoticz Device Widget the user will be able to manage ( On/Off, Set Level, Color Control) the set of devices attached to that group
 
@@ -40,7 +41,7 @@ Edit the file `Conf/PluginConf.txt` and add in the middle the here after line:
 In order to use an IKEA/Tradfri or a Philipps Hue remote:
 1. Pair/Commission each single object to the Zigate (including the remote controller)
 1. Pair the Remote Control with each Bulb you want to be part of such group
-1. Start the plugin and make sure to enable the Group Management
+1. Re-Start the plugin and make sure to enable the Group Management (See below section 3.3)  and to accept new device in Domoticz
    1. During the startup of the Plugin it will check each single main powered device (which have cluster 0x0004 ) and will request the list of group membership.
    1. With all groups discovered during the scan of each device, the plugin will create corresponding Device widget in Domoticz under the name of "`<hardware name> - Zigate Group <group id>`"
 
@@ -49,20 +50,21 @@ During the first discovery, you might see quiet a number of group poping-up in D
 
 ## 4.3. Using  configuration file
 
-You can manually configure your group through a configuration file `Conf/ZigateGroupsConfig-xx.txt` (where xx is the ID of your Hardware in Domoticz. If HardwareID is 7, then your configuration file will be `ZigateGroupsConfig-07.txt`
+You can manually configure your existing group or creating new one through a configuration file `Conf/ZigateGroupsConfig-xx.txt` (where xx is the ID of your Zigate Hardware in Domoticz. If HardwareID is 7, then your configuration file will be ZigateGroupsConfig-07.txt
 
-This is a text file with 1 line per group. Each field will be separated by a ','. Usually call csv
+This is a text file with 1 line per group. Each field will be separated by a ','. Usually call csv. You can also put '#' as first caracter and the line will be considered commented
 
 Column description
-1. Group Id: this is a 4 digits hexa number ( from 0000 to ffee ) user define
-1. Group Name: a series of ASCII characters to name the group. This name will be use for creating the widget into Domoticz.
-1. Device ID List: this is a list of IEEE addresses separated by a ',' The user can find the IEEE in the Domoticz Device list under the column (Device ID).  By default the plugin will find the most appropriate Endpoint to use. In case you have a Multi endpoint multi command device, you might want to specify which Endpoint you want to put in the specific group. In such case you can use '/' as a separator between the IEEE and the Endpoint.
-
+    1. Group Id: this is a 4 digits hexa number ( from 0001 to ffee ) user defined or one that the plugin have discover and created a widget if you want to change the membership of this group
+    1. Group Name: a series of ASCII characters to name the group. This name will be use for creating the widget into Domoticz. If the purpose is the modification of an discovered and automatically created widget group from the plugin you to put the exact same name. 
+    1. Device ID List: this is a list of IEEE addresses separated by a ',' The user can find the IEEE in the Domoticz Device list under the column (Device ID). By default the plugin will find the most appropriate Endpoint to use. In case you have a Multi endpoint multi command device, you might want to specify which Endpoint you want to put in the specific group. In such case you can use '/' as a separator between the IEEE and the Endpoint. 
 If the first character of the line is '#' then it is interpreted as a comment and the line is not processed.
 
 ### To create a group
-1. define the group id
-2. define a name for this group (you will get it as the widget name created in Domoticz)
+
+Edit/create  Conf/ZigateGroupsConfig-xx.txt
+1. define or retrieve (depend what you want) the group id
+2. define or retrieve (depend what you want) a name for this group (you will get it as the widget name created in Domoticz)
 3. List the IEEE (mac address) of each devices you want to get in this group
 
 for example:
@@ -99,7 +101,7 @@ The update configuration will will be :
 
 ### 4.4. Retrieving Remote command events
 
-From that stage, you can eventually add Zigate to this group. It will make each remote controller event seen in Zigate. For that you'll have to use the configuration file and add create a group where you have the Bulb as well as the Zigate IEEE (Zigate IEEE can be found in the utility tab under the Text Notification Widget). You don't have to put the Remote Controller IEEE as it has been already added in the previous stage.
+From that stage, you can eventually add Zigate to this group. It will make each remote controller event seen in Zigate. For that you'll have to use the configuration file and add or create a group where you have the Bulb as well as the Zigate IEEE (Zigate IEEE can be found in the utility tab under the Text Notification Widget). If you only modify the automatically created group widget, you don't have to put the Remote Controller IEEE as it has been already added in the previous stage.
 
 ### 4.5 Warnings
 
@@ -162,4 +164,13 @@ Out of the 4 Groups,
 
 The Group Ikea 1 has also the Zigate included, which means that if there is a Remote Control associated to this group, the event will be visible at Zigate side
 
+
+## 51 Troubleshooting
+
+If the plugin don’t have created any group widget and you are sure that you have a remote that create zigbee group and this remote is paired with the zigate and an other device that is also paired with the zigate try to:
+    1. Remove the file  Data/GroupList-xx.pck
+    1. Verify that the group management is enable (section 3.3)
+    1. If you have created it remove the file  Conf/ZigateGroupsConfig-xx.txt
+    1. Allow new hardware  in Domoticz Configuration
+    1. Restart the zigate plugin
 
