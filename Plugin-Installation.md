@@ -16,6 +16,12 @@ To install:
    * It will create a folder 'Domoticz-Zigate'
    * Restart Domoticz.
 
+Attention:
+* If you are installing the plugin on Synlogy, 
+  * You need git-server package
+  * Domoticz with python
+
+
 In the web UI, navigate to the Hardware page. In the hardware dropdown there will be an entry called &quot;Zigate plugin&quot;.
 
 ## Update
