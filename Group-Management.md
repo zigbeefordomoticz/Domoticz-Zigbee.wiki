@@ -1,17 +1,21 @@
 ## 1. Purpose
 The purpose is to offer the possibility to use the Zigate group functionality.
 
-## 2. Approach
+## 2. Glossary
+* ZigateGroupsConfig-xx.txt: This is a unique file per Zigate Hardware, where you will be able to configure the Groups
+* GroupID : This is 4 digits hexa-number which identify the group. It could a number out of your head, but it could also be a number retrieve from the plugin (especially if you want to use the group created by a remote command)
+
+## 3. Approach
 The group will be managed through domoticz widgets (not in the group section, but in the switch).
 
-## 3. General Approach
+## 4. General Approach
 As we don't have any user interface to manage the group, the plugin will rely on 
-1. any Remote Controller wih which the user has created group. Automatically the Plugin will retrieve those groups and will create a widget in Domoticz
+1. any Remote Controller which the user has created group. Automatically the Plugin will retrieve those groups and will create a widget in Domoticz
 1. an `Conf/ZigateGroupsConfig-xx.txt` file in which the user will describe the groups to be created/managed by Zigate.
 
 Through the Domoticz Widget the user will be able to manage ( On/Off, Set Level, Color Control) the set of devices attached to that group
 
-## 3.1. Using a Remote Controller (Pairing a remote control)
+## 4.1. Using a Remote Controller (Pairing a remote control)
 
 In order to use an IKEA/Tradfri or a Philipps Hue remote:
 1. Pair/Commission each single object to the Zigate (including the remote controller)
@@ -27,7 +31,7 @@ During the first discovery, you might see quiet a number of group poping-up in D
 
 You must have a 3.0f or above firmware installed on Zigate
 
-## 3.2. Using  configuration file
+## 4.2. Using  configuration file
 
 You can manually configure your group through a configuration file `Conf/ZigateGroupsConfig-xx.txt` (where xx is the ID of your Hardware in Domoticz. If HardwareID is 7, then your configuration file will be `ZigateGroupsConfig-07.txt`
 
@@ -77,21 +81,21 @@ The update configuration will will be :
 
 `0014,Shutters North,20918a0000038f6f`
 
-### 3.3. How to enable it
+### 4.3. How to enable it
 
 1. Enable the functionality in the plugin
 Edit the file `Conf/PluginConf.txt` and add in the middle the here after line:
 `'enablegroupmanagement':'1',`
 
 
-### 3.4 Warnings
+### 4.4 Warnings
 
 * In the current implementation of the Zigate and its plugin, when Zigate is sending a command to an object or a list of objects, there is no guaranty that the object receives the command. 
 * If you want to force a rescan of group membership (like if you have added a new device), you can simply remove the file `Data/GroupList-xx.pck` and restart the plugin
 * I have seen a better way to work - and discover group membership - when the bulbs are on. I highly recommending when you are configuring your groups to have all existing groups on before , and get all bulbs you want to add to a group On as well.
 
 
-## 4 Internals
+## 5. Internals
 
 Here after is an abstract on how the Group Management is handled by the plugin. 
 
