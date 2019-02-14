@@ -62,7 +62,7 @@ If the first character of the line is '#' then it is interpreted as a comment an
 
 ### To create a group
 
-Edit/create  Conf/ZigateGroupsConfig-xx.txt
+Edit/create  `Conf/ZigateGroupsConfig-xx.txt`
 1. define or retrieve (depend what you want) the group id
 2. define or retrieve (depend what you want) a name for this group (you will get it as the widget name created in Domoticz)
 3. List the IEEE (mac address) of each devices you want to get in this group
