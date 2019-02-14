@@ -5,16 +5,25 @@ The purpose is to offer the possibility to use the Zigate group functionality.
 * _ZigateGroupsConfig-xx.txt_: This is a unique file per Zigate Hardware, where you will be able to configure the Groups
 * _GroupID_ : This is 4 digits hexa-number which identify the group. It could a number out of your head, but it could also be a number retrieve from the plugin (especially if you want to use the group created by a remote command)
 * _GroupList-xx.pck__ : This binary file is containing all operational groups created/updated by the plugin. In case you have added/removed devices, in case you have paired a Remote command to a Bulb and you want to force the discovery, you will have to remove that file and restart the plugin.
+* _HardwareID_ : This is the HardwareID of the Zigate plugin. You can find it in the Domoticz Hardware Tab. 
 
 ## 3. Approach
 The group will be managed through domoticz Device widgets (not in the group section, but in the switch).
 
 ## 4. General Approach
-As we don't have any user interface to manage the group, the plugin will rely on 
-1. any Remote Controller which the user has created group. Automatically the Plugin will retrieve those groups and will create a widget in Domoticz
-1. an `Conf/ZigateGroupsConfig-xx.txt` file in which the user will describe the groups to be created/managed by Zigate.
 
-Through the Domoticz Widget the user will be able to manage ( On/Off, Set Level, Color Control) the set of devices attached to that group
+As we don't have any user interface to manage the group, the plugin will rely on 
+
+1. an `Conf/ZigateGroupsConfig-xx.txt` file in which the user will describe the groups to be created/managed by Zigate.
+1. any Remote Controller which the user has created group. Automatically the Plugin will retrieve those groups and will create a widget in Domoticz
+
+Through the Domoticz Device Widget the user will be able to manage ( On/Off, Set Level, Color Control) the set of devices attached to that group
+
+The Device Widget definition will be based on the most powerful device capabilities:
+* If we have only switches and plugs in the group, the Group Device widget will be a switch
+* If we have switches, plugs, blind and dimable lights, the group Device widget will be a LevelControl light
+
+
 
 ### 4.1. How to enable it
 
