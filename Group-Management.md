@@ -15,7 +15,13 @@ As we don't have any user interface to manage the group, the plugin will rely on
 
 Through the Domoticz Widget the user will be able to manage ( On/Off, Set Level, Color Control) the set of devices attached to that group
 
-## 4.1. Using a Remote Controller (Pairing a remote control)
+### 4.1. How to enable it
+
+1. Enable the functionality in the plugin
+Edit the file `Conf/PluginConf.txt` and add in the middle the here after line:
+`'enablegroupmanagement':'1',`
+
+## 4.2. Using a Remote Controller (Pairing a remote control)
 
 In order to use an IKEA/Tradfri or a Philipps Hue remote:
 1. Pair/Commission each single object to the Zigate (including the remote controller)
@@ -31,7 +37,7 @@ During the first discovery, you might see quiet a number of group poping-up in D
 
 You must have a 3.0f or above firmware installed on Zigate
 
-## 4.2. Using  configuration file
+## 4.3. Using  configuration file
 
 You can manually configure your group through a configuration file `Conf/ZigateGroupsConfig-xx.txt` (where xx is the ID of your Hardware in Domoticz. If HardwareID is 7, then your configuration file will be `ZigateGroupsConfig-07.txt`
 
@@ -80,13 +86,6 @@ My initial setup was:
 The update configuration will will be : 
 
 `0014,Shutters North,20918a0000038f6f`
-
-### 4.3. How to enable it
-
-1. Enable the functionality in the plugin
-Edit the file `Conf/PluginConf.txt` and add in the middle the here after line:
-`'enablegroupmanagement':'1',`
-
 
 ### 4.4 Warnings
 
