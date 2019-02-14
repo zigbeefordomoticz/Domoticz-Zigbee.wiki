@@ -131,6 +131,8 @@ Here after is an abstract on how the Group Management is handled by the plugin.
 
 What does mean the log produced by the plugin at the end of the Group Processing:
 
+
+
 `Feb 14 14:09:03 rasp domoticz[21610]: (Zigate-DEV) Group: 1003 - Groupe Plug Aqara`
 `Feb 14 14:09:03 rasp domoticz[21610]: (Zigate-DEV) Group: 1003 - [('c9da', '01')]`
 `Feb 14 14:09:03 rasp domoticz[21610]: (Zigate-DEV)   - device: c9da/01 00158d00024d873d`
@@ -144,6 +146,9 @@ What does mean the log produced by the plugin at the end of the Group Processing
 `Feb 14 14:09:03 rasp domoticz[21610]: (Zigate-DEV) Group: 1001 - Groupe Lampes IKEA`
 `Feb 14 14:09:03 rasp domoticz[21610]: (Zigate-DEV) Group: 1001 - [('f748', '01')]`
 `Feb 14 14:09:03 rasp domoticz[21610]: (Zigate-DEV)   - device: f748/01 90fd9ffffe86c7a1`
+`Feb 14 14:09:03 rasp domoticz[21610]: Status: (Zigate-DEV) Group startup done`
+
+
 
 
 Out of the 4 Groups,
