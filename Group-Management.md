@@ -111,5 +111,33 @@ Here after is an abstract on how the Group Management is handled by the plugin.
 1. When the `Conf/ZigateGroupsConfig` has been processed and this is in line with the device group membership, the Group configuration will be stored in a `Data/GroupList-xx.pck` 'pickle' format file (not editable).
 1. At start in order to speedup the startup process if the 'pickle' file is newer than the `Conf/ZigateGroupsConfig`, we will simply load the pickle file and finish the process without a full discovery
 
+### Decrypting the Log
+
+What does mean the log produced by the plugin at the end of the Group Processing:
+
+`Feb 14 14:09:03 rasp domoticz[21610]: (Zigate-DEV) Group: 1003 - Groupe Plug Aqara`
+`Feb 14 14:09:03 rasp domoticz[21610]: (Zigate-DEV) Group: 1003 - [('c9da', '01')]`
+`Feb 14 14:09:03 rasp domoticz[21610]: (Zigate-DEV)   - device: c9da/01 00158d00024d873d`
+`Feb 14 14:09:03 rasp domoticz[21610]: (Zigate-DEV) Group: 0000 - Groupe Xiaomi`
+`Feb 14 14:09:03 rasp domoticz[21610]: (Zigate-DEV) Group: 0000 - [('c9da', '01')]`
+`Feb 14 14:09:03 rasp domoticz[21610]: (Zigate-DEV)   - device: c9da/01 00158d00024d873d`
+`Feb 14 14:09:03 rasp domoticz[21610]: (Zigate-DEV) Group: 630d - Groupe IKEA 1`
+`Feb 14 14:09:03 rasp domoticz[21610]: (Zigate-DEV) Group: 630d - [('f748', '01'), ('0000', '01')]`
+`Feb 14 14:09:03 rasp domoticz[21610]: (Zigate-DEV)   - device: f748/01 90fd9ffffe86c7a1`
+`Feb 14 14:09:03 rasp domoticz[21610]: (Zigate-DEV)   - device: 0000/01 00158d0001ededde`
+`Feb 14 14:09:03 rasp domoticz[21610]: (Zigate-DEV) Group: 1001 - Groupe Lampes IKEA`
+`Feb 14 14:09:03 rasp domoticz[21610]: (Zigate-DEV) Group: 1001 - [('f748', '01')]`
+`Feb 14 14:09:03 rasp domoticz[21610]: (Zigate-DEV)   - device: f748/01 90fd9ffffe86c7a1`
+
+
+Out of the 4 Groups,
+* Groupe Plug Aqara
+  * groupID: 1003
+  * 1 device: c9da/01 00158d00024d873d
+* Groupe IKEA 1
+  * groupID: 630d
+  * 2 devices  f748/01 90fd9ffffe86c7a1 and 0000/01 00158d0001ededde (Zigate)
+
+The Group Ikea 1 has also the Zigate included, which means that if there is a Remote Control associated to this group, the event will be visible at Zigate side
 
 
