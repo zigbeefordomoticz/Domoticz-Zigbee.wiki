@@ -7,7 +7,7 @@ The purpose is to offer the possibility to use the Zigate group functionality.
 * _GroupList-xx.pck__ : This binary file is containing all operational groups created/updated by the plugin. In case you have added/removed devices, in case you have paired a Remote command to a Bulb and you want to force the discovery, you will have to remove that file and restart the plugin.
 
 ## 3. Approach
-The group will be managed through domoticz widgets (not in the group section, but in the switch).
+The group will be managed through domoticz Device widgets (not in the group section, but in the switch).
 
 ## 4. General Approach
 As we don't have any user interface to manage the group, the plugin will rely on 
@@ -18,7 +18,10 @@ Through the Domoticz Widget the user will be able to manage ( On/Off, Set Level,
 
 ### 4.1. How to enable it
 
+**You must have a 3.0f or above firmware installed on Zigate**
+
 1. Enable the functionality in the plugin
+
 Edit the file `Conf/PluginConf.txt` and add in the middle the here after line:
 `'enablegroupmanagement':'1',`
 
@@ -29,14 +32,10 @@ In order to use an IKEA/Tradfri or a Philipps Hue remote:
 1. Pair the Remote Control with each Bulb you want to be part of such group
 1. Start the plugin and make sure to enable the Group Management
    1. During the startup of the Plugin it will check each single main powered device (which have cluster 0x0004 ) and will request the list of group membership.
-   1. With all groups discovered during the scan of each device, the plugin will if require create corresponding widget in Domoticz under the name of "`<hardware name> - Zigate Group <group id>`"
-
-From that stage, you can eventually add Zigate to this group. It will make each remote controller event seen in Zigate. For that you'll have to use the configuration file and add create a group where you have the Bulb as well as the Zigate IEEE (Zigate IEEE can be found in the utility tab under the Text Notification Widget). You don't have to put the Remote Controller IEEE as it has been already added in the previous stage.
+   1. With all groups discovered during the scan of each device, the plugin will create corresponding Device widget in Domoticz under the name of "`<hardware name> - Zigate Group <group id>`"
 
 ### Attention
 During the first discovery, you might see quiet a number of group poping-up in Domoticz. These are groups which were created prior and which might relate to some Hub or other commands.
-
-You must have a 3.0f or above firmware installed on Zigate
 
 ## 4.3. Using  configuration file
 
@@ -45,7 +44,7 @@ You can manually configure your group through a configuration file `Conf/ZigateG
 This is a text file with 1 line per group. Each field will be separated by a ','. Usually call csv
 
 Column description
-1. Group Id: this is a 4 digits hexa number ( from 0001 to ffff ) user define
+1. Group Id: this is a 4 digits hexa number ( from 0000 to ffee ) user define
 1. Group Name: a series of ASCII characters to name the group. This name will be use for creating the widget into Domoticz.
 1. Device ID List: this is a list of IEEE addresses separated by a ',' The user can find the IEEE in the Domoticz Device list under the column (Device ID).  By default the plugin will find the most appropriate Endpoint to use. In case you have a Multi endpoint multi command device, you might want to specify which Endpoint you want to put in the specific group. In such case you can use '/' as a separator between the IEEE and the Endpoint.
 
@@ -88,7 +87,11 @@ The update configuration will will be :
 
 `0014,Shutters North,20918a0000038f6f`
 
-### 4.4 Warnings
+### 4.4. Retrieving Remote command events
+
+From that stage, you can eventually add Zigate to this group. It will make each remote controller event seen in Zigate. For that you'll have to use the configuration file and add create a group where you have the Bulb as well as the Zigate IEEE (Zigate IEEE can be found in the utility tab under the Text Notification Widget). You don't have to put the Remote Controller IEEE as it has been already added in the previous stage.
+
+### 4.5 Warnings
 
 * In the current implementation of the Zigate and its plugin, when Zigate is sending a command to an object or a list of objects, there is no guaranty that the object receives the command. 
 * If you want to force a rescan of group membership (like if you have added a new device), you can simply remove the file `Data/GroupList-xx.pck` and restart the plugin
