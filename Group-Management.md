@@ -17,7 +17,7 @@ As we don't have any user interface to manage the group, the plugin will rely on
 
 1. an `Conf/ZigateGroupsConfig-xx.txt` file in which the user will describe the groups to be created/managed by Zigate.
 1. any Remote Controller which the user has created group. Automatically the Plugin will retrieve those groups and will create a widget in Domoticz
-   * For any Zigbee group created from the pairing of a Remote Controller and other hardware that is also paired with the zigate. The Plugin will retrieve those groups and will create widget in Domoticz for this group. (at the plugin starting time and only if domoticz accept new device,  see below more explanation)
+  For any Zigbee group created from the pairing of a Remote Controller and other hardware that is also paired with the zigate. The Plugin will retrieve those groups and will create widget in Domoticz for this group. (at the plugin starting time and only if domoticz accept new device,  see below more explanation)
 
 Through the Domoticz Device Widget the user will be able to manage ( On/Off, Set Level, Color Control) the set of devices attached to that group
 
