@@ -4,6 +4,7 @@ The purpose is to offer the possibility to use the Zigate group functionality.
 ## 2. Glossary
 * _ZigateGroupsConfig-xx.txt_: This is a unique file per Zigate Hardware, where you will be able to configure the Groups
 * _GroupID_ : This is 4 digits hexa-number which identify the group. It could a number out of your head, but it could also be a number retrieve from the plugin (especially if you want to use the group created by a remote command)
+* _GroupList-xx.pck__ : This binary file is containing all operational groups created/updated by the plugin. In case you have added/removed devices, in case you have paired a Remote command to a Bulb and you want to force the discovery, you will have to remove that file and restart the plugin.
 
 ## 3. Approach
 The group will be managed through domoticz widgets (not in the group section, but in the switch).
