@@ -55,9 +55,9 @@ You can manually configure your existing group or creating new one through a con
 This is a text file with 1 line per group. Each field will be separated by a ','. Usually call csv. You can also put '#' as first caracter and the line will be considered commented
 
 Column description
-    1. Group Id: this is a 4 digits hexa number ( from 0001 to ffee ) user defined or one that the plugin have discover and created a widget if you want to change the membership of this group
-    1. Group Name: a series of ASCII characters to name the group. This name will be use for creating the widget into Domoticz. If the purpose is the modification of an discovered and automatically created widget group from the plugin you to put the exact same name. 
-    1. Device ID List: this is a list of IEEE addresses separated by a ',' The user can find the IEEE in the Domoticz Device list under the column (Device ID). By default the plugin will find the most appropriate Endpoint to use. In case you have a Multi endpoint multi command device, you might want to specify which Endpoint you want to put in the specific group. In such case you can use '/' as a separator between the IEEE and the Endpoint. 
+1. Group Id: this is a 4 digits hexa number ( from 0001 to ffee ) user defined or one that the plugin have discover and created a widget if you want to change the membership of this group
+1. Group Name: a series of ASCII characters to name the group. This name will be use for creating the widget into Domoticz. If the purpose is the modification of an discovered and automatically created widget group from the plugin you to put the exact same name. 
+1. Device ID List: this is a list of IEEE addresses separated by a ',' The user can find the IEEE in the Domoticz Device list under the column (Device ID). By default the plugin will find the most appropriate Endpoint to use. In case you have a Multi endpoint multi command device, you might want to specify which Endpoint you want to put in the specific group. In such case you can use '/' as a separator between the IEEE and the Endpoint. 
 If the first character of the line is '#' then it is interpreted as a comment and the line is not processed.
 
 ### To create a group
