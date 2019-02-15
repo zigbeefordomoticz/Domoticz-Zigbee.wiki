@@ -165,7 +165,7 @@ Out of the 4 Groups,
 The Group Ikea 1 has also the Zigate included, which means that if there is a Remote Control associated to this group, the event will be visible at Zigate side
 
 
-## 51 Troubleshooting
+## 5.1 Troubleshooting
 
 If the plugin don’t have created any group widget and you are sure that you have a remote that create zigbee group and this remote is paired with the zigate and an other device that is also paired with the zigate try to:
     1. Remove the file  Data/GroupList-xx.pck
