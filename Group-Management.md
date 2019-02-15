@@ -41,7 +41,7 @@ Edit the file `Conf/PluginConf.txt` and add in the middle the here after line:
 In order to use an IKEA/Tradfri or a Philipps Hue remote:
 1. Pair/Commission each single object to the Zigate (including the remote controller)
 1. Pair the Remote Control with each Bulb you want to be part of such group
-1. Re-Start the plugin and make sure to enable the Group Management (See below section 3.3)  and to accept new device in Domoticz
+1. Re-Start the plugin and make sure to enable the Group Management (See above Enable the functionality in the plugin)  and to accept new device in Domoticz
    1. During the startup of the Plugin it will check each single main powered device (which have cluster 0x0004 ) and will request the list of group membership.
    1. With all groups discovered during the scan of each device, the plugin will create corresponding Device widget in Domoticz under the name of "`<hardware name> - Zigate Group <group id>`"
 
