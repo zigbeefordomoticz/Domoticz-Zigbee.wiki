@@ -34,6 +34,7 @@ If you name the file PluginConf-xx.txt ( where xx is the HardwareId of the plugi
 | channel | 0 | Channel list for the ZigBee Radio | 4.0 |
 | TXpower | 0 | This function allows control for transmission on a JN516x high-power module to be enabled or disabled. Values are 0 < 0x80 < 0xbf | 4.1 & Firm 3.0f |
 | Ping | 1 | Enable or Disable a ping feature, which ensure that the Zigate connectivity is always on. In case of failure , retry to connect | 4.1 |
+| Certification |  | Set Certification to CE or FCC | 4.1 & Firm 3.0f |
 
 ### Plugin Directories
 | Field                | Default | Description | Version |
