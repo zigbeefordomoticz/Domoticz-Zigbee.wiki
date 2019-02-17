@@ -60,6 +60,7 @@ Either the information is coming from one of the plugin user (through direct com
 | LCT001 |  Color Switch RGBWW | Hue bulb A19 | Full Op. |   4.1.0        |
 | LST002 |  Color Switch RGBWW | Hue LightStrips Plus | Full Op. |   4.1.0        |
 | LCT007 |  Color Switch RGBWW | Hue bulb A19 | Full Op. |   4.1.0        |
+| RWL021 | Remote Control | Remote Control with On/Off/DIM+/DIM- |  | 4.1.0 & Firm 3.0f |
 
 ### Philio Technology Corporation
 
