@@ -25,7 +25,7 @@ Either the information is coming from one of the plugin user (through direct com
 | LED1545G12 | Combined  Switch+Level+Color control | | Fully Operationnal | 2.4.0 |
 | LED1546G12 | Combined  Switch+Level+Color control | |  Fully Operationnal | 2.4.0 |
 | LED 1622G12 | Switch Light, Level Control | You can switch on/off the lead, managed the LUX via the level control. | Fully operationnal | 2.3.5 |
-| remote control E1524 | Remote Control | Pair the device, then associate with Ikea devices using touchlink, finaly add Zigate to the group created| Fully Operationnal | 4.10 |
+| remote control E1524 | Remote Control | Pair the device, then associate with Ikea devices using touchlink, finaly add Zigate to the group created | Fully Operationnal | 4.10 @ Firm 3.0f |
 | TRADFRI motion sensor |  | | Not supported | required Group/Scene |
 
 ### Innr
