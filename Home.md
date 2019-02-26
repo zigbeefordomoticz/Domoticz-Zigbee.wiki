@@ -7,4 +7,4 @@ We are contributing to this project on our spare time. If you do consider that i
 
 * The Wiki is available [here](https://github.com/pipiche38/Domoticz-Zigate-Wiki/blob/master/en-eng/Home.md)
 * Ce Wiki est disponible [ici](https://github.com/pipiche38/Domoticz-Zigate-Wiki/blob/master/fr-fr/Home.md)
-* De Wiki is [hier](https://github.com/pipiche38/Domoticz-Zigate-Wiki/blob/master/nl-dut/Home.md) beschikbaar 
+* De Wiki is [hier](https://github.com/pipiche38/Domoticz-Zigate-Wiki/blob/master/nl-dut/Start.md) beschikbaar 
