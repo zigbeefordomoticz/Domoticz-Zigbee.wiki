@@ -7,6 +7,6 @@ We are contributing to this project on our spare time. If you do consider that i
 
 * The Wiki is available [here](https://github.com/zigbeefordomoticz/wiki/blob/master/en-eng/Home.md)
 * Ce Wiki est disponible [ici](https://github.com/zigbeefordomoticz/wiki/blob/master/fr-fr/Home.md)
-* De Wiki is [hier](https://github.com/zigbeefordomoticz/wiki/blob/master/nl-dut/Start.md) beschikbaar 
+* De Wiki is [hier](https://github.com/zigbeefordomoticz/wiki/blob/master/nl-dut/Home.md) beschikbaar 
 
 If you want to contribute to the plugin, please see here after some [Guidelines](https://github.com/zigbeefordomoticz/wiki/blob/stable/CONTRIBUTING.md).
