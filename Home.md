@@ -9,4 +9,4 @@ We are contributing to this project on our spare time. If you do consider that i
 * Ce Wiki est disponible [ici](https://zigbeefordomoticz.github.io/wiki/fr-fr)
 * De Wiki is [hier](https://github.com/zigbeefordomoticz/wiki/blob/master/nl-dut/Home.md) beschikbaar 
 
-If you want to contribute to the plugin, please see here after some [Guidelines](https://github.com/zigbeefordomoticz/wiki/blob/stable6/CONTRIBUTING.md).
+If you want to contribute to the plugin, please see here after some [Guidelines](https://github.com/zigbeefordomoticz/Domoticz-Zigbee/blob/stable6/CONTRIBUTING.md).
